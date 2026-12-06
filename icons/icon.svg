@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="flicks">
+  <rect width="512" height="512" rx="96" ry="96" fill="#1b4d3e"/>
+  <text x="256" y="256"
+        fill="#ffffff"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="320" font-weight="700"
+        text-anchor="middle" dominant-baseline="central">f</text>
+</svg>

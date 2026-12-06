@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+# the scoring pass scratch. tools/vectors.json is the record, these are not.
+tools/scores/
+# the links lookup cache. src/links.js is the record, this is not.
+tools/links_cache.json
+# the shows lookup cache. src/shows.js is the record, this is not.
+tools/shows_cache.json
+
+# the deploy folder is built by tools/pack.sh
+deploy/
+
+# Claude Design exports. they load an untracked runtime and never ship (FL-43).
+ui/direction_b/
+*.dc.html

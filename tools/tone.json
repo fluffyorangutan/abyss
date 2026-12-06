@@ -1,0 +1,1059 @@
+{
+  "_note": "two lines per title, written by hand for the space job. line one is the tone. line two is the facet score, and every word in it must be in the FACETS list at the top of tools/build_space.py. an unknown word stops the build. nothing here is a rating and nothing here reaches the tonight surface.",
+  "Arrival": [
+    "a linguist is asked to speak to something that does not live in time the way she does.",
+    "space · grief · language · craft · quiet · dread · loneliness · memory"
+  ],
+  "The Matrix": [
+    "a bored office worker is told the world is a machine, then taught to fight it.",
+    "future · machines · spectacle · fights · cool · dread · loud"
+  ],
+  "Interstellar": [
+    "a father leaves the planet to save it and loses the years with his daughter.",
+    "space · family · grief · spectacle · craft · dread · loud"
+  ],
+  "Spirited Away": [
+    "a sulky girl works in a bathhouse for spirits and grows up in one summer.",
+    "animation · kids · craft · warmth · monsters · work · quiet"
+  ],
+  "Arrested Development S1-3": [
+    "a rich family loses everything and none of them learn anything.",
+    "family · satire · deadpan · banter · ensemble · silly · money"
+  ],
+  "Spider-Man: Into the Spider-Verse": [
+    "a kid finds out he is not the only one, and that the job is his anyway.",
+    "animation · kids · craft · spectacle · warmth · youth · loud"
+  ],
+  "Parasite": [
+    "a poor family takes over a rich house one job at a time until it turns.",
+    "class · con · dread · craft · ensemble · city · bleak"
+  ],
+  "Heat": [
+    "a crew and a cop circle each other, and the work is what both of them love.",
+    "crime · heist · guns · brotherhood · city · craft · cool · loud"
+  ],
+  "Jurassic Park": [
+    "the wonder lasts twenty minutes, then the fence goes down.",
+    "monsters · spectacle · kids · nostalgia · survival · comfort · loud"
+  ],
+  "The Big Lebowski": [
+    "a man who does nothing is mistaken for a man who does something.",
+    "hangout · absurd · banter · deadpan · comfort · crime · silly"
+  ],
+  "Whiplash": [
+    "a drummer and a teacher push each other past the point of sense.",
+    "music · craft · obsession · dread · school · loud"
+  ],
+  "Toy Story 3": [
+    "the toys face the incinerator and then the front door.",
+    "animation · kids · grief · warmth · tender · comfort"
+  ],
+  "Up": [
+    "an old man ties his house to balloons rather than let go of it.",
+    "animation · grief · travel · warmth · kids · tender · nature"
+  ],
+  "Sinners": [
+    "a homecoming turns into a siege, and the music carries both halves.",
+    "music · monsters · spectacle · craft · period · dread · loud"
+  ],
+  "Andor": [
+    "a thief becomes useful to a rebellion he did not ask to join.",
+    "space · politics · procedure · craft · dread · work · quiet"
+  ],
+  "Fawlty Towers": [
+    "a hotel run by a man who hates guests, and it gets worse every episode.",
+    "farce · absurd · banter · work · silly · comfort · deadpan"
+  ],
+  "Inception": [
+    "a heist crew works one floor down in a man's head.",
+    "heist · future · spectacle · craft · grief · procedure · loud"
+  ],
+  "E.T. the Extra-Terrestrial": [
+    "a lonely boy hides something in the shed and the whole family changes.",
+    "kids · family · warmth · tender · space · nostalgia · comfort"
+  ],
+  "Saving Private Ryan": [
+    "men are sent into a war to fetch one man out of it.",
+    "war · ensemble · spectacle · grief · brotherhood · procedure · loud"
+  ],
+  "La La Land": [
+    "two people help each other get what they wanted and lose each other doing it.",
+    "music · romance · craft · grief · city · tender · art"
+  ],
+  "Dazed and Confused": [
+    "the last day of school, nobody has a plan, and that is the film.",
+    "hangout · youth · nostalgia · school · banter · summer · comfort · music"
+  ],
+  "BlacKkKlansman": [
+    "a black cop works a klan cell by phone while a white cop wears his face.",
+    "crime · satire · politics · procedure · period · banter · craft"
+  ],
+  "What We Do in the Shadows": [
+    "vampires share a flat and argue about the washing up.",
+    "absurd · deadpan · silly · monsters · hangout · banter · ensemble"
+  ],
+  "The Dark Knight": [
+    "a city and a man both find out what they will not do.",
+    "crime · city · spectacle · dread · craft · guns · loud"
+  ],
+  "Oppenheimer": [
+    "a man builds the thing and then has to live in the room afterwards.",
+    "war · politics · craft · dread · ensemble · period · loud"
+  ],
+  "Raiders of the Lost Ark": [
+    "an archaeologist punches nazis across three continents and never stops moving.",
+    "travel · chase · spectacle · nostalgia · comfort · period · loud"
+  ],
+  "Obsession": [
+    "a look that will not let go, drawn out to the length of a life.",
+    "obsession · romance · grief · craft · dread · quiet"
+  ],
+  "Goodfellas": [
+    "thirty years of a life that was good until it was not.",
+    "crime · ensemble · money · period · craft · bleak · loud"
+  ],
+  "Mad Max: Fury Road": [
+    "one chase out and the same chase back, and the whole world is in it.",
+    "chase · cars · spectacle · desert · survival · craft · loud"
+  ],
+  "Blade Runner 2049": [
+    "a machine goes looking for a birth and finds out he is not the point.",
+    "future · space · loneliness · craft · quiet · dread · machines"
+  ],
+  "Dune": [
+    "a boy is moved onto a planet that wants to kill him and told he is owed it.",
+    "space · future · spectacle · politics · desert · dread · craft"
+  ],
+  "Before Sunrise": [
+    "two strangers get off a train and talk until morning.",
+    "romance · travel · hangout · quiet · tender · youth · language"
+  ],
+  "The Grand Budapest Hotel": [
+    "a concierge, a lobby boy, and a stolen painting, told at speed.",
+    "farce · craft · period · ensemble · banter · comfort · art"
+  ],
+  "In Bruges": [
+    "two hitmen are parked in a pretty town and one of them cannot bear it.",
+    "crime · travel · grief · banter · deadpan · guns · tender"
+  ],
+  "Everybody Wants Some!!": [
+    "a college baseball team, one weekend, no plot on purpose.",
+    "hangout · youth · sport · banter · music · comfort · school"
+  ],
+  "The Godfather": [
+    "a son who wanted out ends up running it.",
+    "crime · family · period · craft · ensemble · bleak"
+  ],
+  "The Departed": [
+    "two men are planted in the wrong houses and both start to crack.",
+    "crime · dread · procedure · city · ensemble · guns · loud"
+  ],
+  "Ratatouille": [
+    "a rat cooks, and the review at the end is about memory not food.",
+    "animation · food · craft · warmth · work · art · tender"
+  ],
+  "Hot Fuzz": [
+    "a london cop is sent to a village where nothing happens, and everything does.",
+    "farce · small-town · banter · guns · brotherhood · silly · loud"
+  ],
+  "The Karate Kid": [
+    "a boy is taught something that is not really about fighting.",
+    "kids · sport · underdog · warmth · travel · comfort · tender"
+  ],
+  "Knives Out": [
+    "a house full of liars and one detective who enjoys them.",
+    "mystery · ensemble · banter · satire · class · comfort · craft"
+  ],
+  "Ocean's Eleven": [
+    "eleven men rob three casinos and enjoy every minute of it.",
+    "heist · ensemble · cool · banter · money · comfort · craft"
+  ],
+  "Top Gun: Maverick": [
+    "an old pilot trains the young ones and then flies the mission himself.",
+    "machines · spectacle · brotherhood · sport · nostalgia · craft · loud"
+  ],
+  "Everything Everywhere All at Once": [
+    "a laundromat tax audit turns into every life she did not live.",
+    "family · absurd · spectacle · grief · craft · tender · loud"
+  ],
+  "The Social Network": [
+    "a website is built out of a grudge and the grudge outlasts it.",
+    "work · money · banter · craft · loneliness · school · bleak"
+  ],
+  "Fargo": [
+    "a small crime in the snow, handled by a patient pregnant cop.",
+    "crime · small-town · deadpan · procedure · absurd · bleak"
+  ],
+  "Minority Report": [
+    "a cop who arrests people before the crime is arrested before his own.",
+    "future · procedure · chase · spectacle · craft · dread"
+  ],
+  "Inside Man": [
+    "a bank robbery that is not a bank robbery, run like a chess game.",
+    "heist · city · procedure · ensemble · craft · cool · banter"
+  ],
+  "The Death of Stalin": [
+    "the men around a corpse start manoeuvring before the body is cold.",
+    "satire · politics · farce · ensemble · banter · period · bleak"
+  ],
+  "Seven Psychopaths": [
+    "a writer with no script gets a plot he did not want.",
+    "crime · absurd · banter · art · guns · deadpan · silly"
+  ],
+  "A Fish Called Wanda": [
+    "four crooks double-cross each other and the timing is the whole engine.",
+    "farce · con · ensemble · banter · silly · money · craft"
+  ],
+  "The Fugitive": [
+    "a man runs, a marshal follows, and both of them are good at it.",
+    "chase · procedure · craft · city · law · loud"
+  ],
+  "Primal Fear": [
+    "a lawyer takes the case for the fame and gets played.",
+    "law · courtroom · mystery · con · dread · craft"
+  ],
+  "Man of Steel": [
+    "a god learns what he is and levels a city working it out.",
+    "spectacle · monsters · grief · loud · future · machines"
+  ],
+  "Logan Lucky": [
+    "two brothers rob a speedway with no money and no plan that looks like one.",
+    "heist · small-town · brotherhood · banter · deadpan · comfort · underdog"
+  ],
+  "Catch Me If You Can": [
+    "a boy runs from a broken house by pretending to be everyone.",
+    "con · chase · family · period · warmth · travel · comfort"
+  ],
+  "Shaun of the Dead": [
+    "a man fixes his life during a zombie outbreak he barely notices.",
+    "farce · monsters · friendship · banter · silly · comfort · city"
+  ],
+  "Caught Stealing": [
+    "a man is handed a cat and a bag of trouble he did not order.",
+    "crime · city · chase · ensemble · dread · banter"
+  ],
+  "Snatch": [
+    "a stolen diamond bounces between people who all deserve each other.",
+    "crime · farce · ensemble · banter · con · loud · silly"
+  ],
+  "Pulp Fiction": [
+    "three stories fold over each other and the talk is the point.",
+    "crime · banter · ensemble · craft · cool · guns · absurd"
+  ],
+  "Die Hard": [
+    "one man, one building, and a christmas party that goes wrong.",
+    "guns · spectacle · survival · banter · comfort · city · loud"
+  ],
+  "The Adventures of Tintin": [
+    "a boy reporter, a drunk captain, and a chase drawn as one long take.",
+    "animation · chase · travel · sea · kids · spectacle · comfort"
+  ],
+  "Edge of Tomorrow": [
+    "a coward dies over and over until he is the best soldier alive.",
+    "future · war · machines · survival · craft · banter · loud"
+  ],
+  "The Man from U.N.C.L.E.": [
+    "two spies who hate each other are made to work together, dressed beautifully.",
+    "cool · con · banter · period · spectacle · travel · craft"
+  ],
+  "The World's End": [
+    "five men redo a pub crawl and one of them has never left it.",
+    "friendship · hangout · absurd · grief · banter · small-town · silly"
+  ],
+  "The Informant!": [
+    "a man informs on his company and keeps lying while he does it.",
+    "con · satire · deadpan · work · absurd · money"
+  ],
+  "Gone Girl": [
+    "a marriage examined by taking it apart in public.",
+    "marriage · mystery · bleak · dread · craft · press · con"
+  ],
+  "Baby Driver": [
+    "a getaway driver runs his whole life on the soundtrack in his ears.",
+    "chase · cars · music · crime · craft · cool · loud"
+  ],
+  "Big Fish": [
+    "a dying father's tall stories, and a son who wants the plain version.",
+    "family · grief · warmth · absurd · tender · travel · art"
+  ],
+  "The Prestige": [
+    "two magicians ruin each other to own one trick.",
+    "obsession · craft · mystery · period · dread · bleak · art"
+  ],
+  "Fracture": [
+    "a husband confesses and still cannot be convicted.",
+    "law · courtroom · mystery · procedure · dread · craft"
+  ],
+  "Se7en": [
+    "two detectives walk through a city built out of a sermon.",
+    "crime · bleak · dread · city · procedure"
+  ],
+  "Superbad": [
+    "two friends spend one night trying not to say the thing they mean.",
+    "youth · friendship · school · banter · silly · hangout · tender"
+  ],
+  "Runaway Jury": [
+    "a jury is bought from the inside and from the outside at once.",
+    "law · courtroom · con · procedure · ensemble · money"
+  ],
+  "Glass Onion": [
+    "a tech billionaire's island puzzle, and the detective enjoys the answer.",
+    "mystery · ensemble · satire · banter · class · money · comfort"
+  ],
+  "The Pink Panther 2": [
+    "clouseau again, broader, and the timing is looser.",
+    "farce · silly · absurd · travel · banter"
+  ],
+  "The Pink Panther": [
+    "a clumsy inspector solves it by accident, loudly.",
+    "farce · silly · absurd · travel · banter"
+  ],
+  "The Nice Guys": [
+    "two bad detectives in seventies los angeles, funnier than they are competent.",
+    "crime · banter · farce · period · city · guns · silly"
+  ],
+  "Life of Pi": [
+    "a boy and a tiger on a boat, and a second story at the end.",
+    "sea · survival · spectacle · religion · travel · craft · quiet"
+  ],
+  "Looper": [
+    "a hitman is sent his older self and has to decide which one to be.",
+    "future · crime · guns · grief · craft · dread"
+  ],
+  "Source Code": [
+    "eight minutes on a train, again and again, to stop a bomb.",
+    "future · trains · procedure · dread · romance · craft"
+  ],
+  "Kiss Kiss Bang Bang": [
+    "a thief pretends to be an actor pretending to be a detective.",
+    "crime · banter · farce · city · guns · silly · art"
+  ],
+  "Mission: Impossible - Fallout": [
+    "the stunts are real and the film is built to hold them up.",
+    "chase · spectacle · guns · procedure · machines · loud"
+  ],
+  "Step Brothers": [
+    "two grown men share a bunk bed and neither will move out.",
+    "silly · absurd · family · banter · hangout"
+  ],
+  "Napoleon Dynamite": [
+    "a boy in idaho with a moon boot and no interest in being liked.",
+    "small-town · deadpan · absurd · school · youth · silly · quiet"
+  ],
+  "Burn After Reading": [
+    "everyone is stupid, nothing matters, and the film says so out loud.",
+    "satire · absurd · ensemble · deadpan · bleak · silly"
+  ],
+  "The Dead Don't Die": [
+    "zombies arrive and the actors keep telling you it is a film.",
+    "monsters · deadpan · satire · absurd · bleak · small-town"
+  ],
+  "Marty Supreme": [
+    "ambition filmed as if it were already important.",
+    "sport · obsession · art · bleak · craft"
+  ],
+  "Hunt for the Wilderpeople": [
+    "a city kid and a grumpy old man go bush, and the country turns it into a manhunt.",
+    "travel · nature · warmth · banter · kids · friendship · comfort · silly"
+  ],
+  "The Secret Life of Walter Mitty": [
+    "a man who daydreams finally books the flight.",
+    "travel · warmth · work · nature · tender · quiet · nostalgia"
+  ],
+  "Chef": [
+    "a cook quits, buys a van, and drives food across the country with his son.",
+    "food · travel · road · warmth · family · work · comfort · music"
+  ],
+  "Piku": [
+    "a daughter, her impossible father, and a car ride from delhi to kolkata.",
+    "road · travel · family · banter · warmth · comfort · tender · cars"
+  ],
+  "The Lunchbox": [
+    "two lonely people write to each other because a tiffin went to the wrong desk.",
+    "food · loneliness · romance · city · tender · quiet · work"
+  ],
+  "The Firm": [
+    "a young lawyer finds out who he actually works for.",
+    "law · con · chase · dread · procedure · money"
+  ],
+  "The Rainmaker": [
+    "a broke lawyer takes on an insurer that lets people die.",
+    "law · courtroom · underdog · procedure · warmth · money"
+  ],
+  "The Client": [
+    "a boy knows too much and picks his own lawyer.",
+    "law · kids · chase · procedure · underdog · dread"
+  ],
+  "A Few Good Men": [
+    "two marines are charged and the case is really about the man who gave the order.",
+    "law · courtroom · war · banter · procedure · craft"
+  ],
+  "Volcano": [
+    "los angeles gets a volcano and the city has to be run like a fire crew.",
+    "spectacle · survival · city · loud · procedure"
+  ],
+  "The Core": [
+    "the planet stops spinning and a crew is sent down to restart it.",
+    "spectacle · space · machines · survival · silly · loud"
+  ],
+  "The Sting": [
+    "two grifters set up a con big enough to bury a mobster.",
+    "con · period · ensemble · banter · money · comfort · craft · music"
+  ],
+  "The Guard": [
+    "an irish cop who does not care meets an fbi agent who does.",
+    "crime · small-town · deadpan · banter · friendship · guns · silly"
+  ],
+  "Three Billboards Outside Ebbing, Missouri": [
+    "a mother rents three signs to shame a town into looking at her daughter's case.",
+    "grief · small-town · revenge · bleak · craft · banter · tender"
+  ],
+  "Game Night": [
+    "a couples game night becomes a real kidnapping, played broad.",
+    "farce · silly · marriage · absurd · banter · chase"
+  ],
+  "Stardust": [
+    "a boy crosses a wall to fetch a fallen star and it turns out to be a woman.",
+    "romance · travel · absurd · warmth · comfort · monsters"
+  ],
+  "Top Gear Botswana Special": [
+    "three friends buy cheap cars, cross botswana, and cannot give them up at the end.",
+    "travel · road · cars · friendship · banter · warmth · comfort · nature · hangout · tender"
+  ],
+  "Top Gear Vietnam Special": [
+    "the length of vietnam on motorbikes nobody wanted to ride.",
+    "travel · road · cars · friendship · banter · warmth · comfort · hangout"
+  ],
+  "Top Gear Bolivia Special": [
+    "the jungle, the death road, and three men who are out of their depth.",
+    "travel · road · cars · friendship · banter · jungle · survival · hangout · comfort"
+  ],
+  "Top Gear India Special": [
+    "a trade mission that nobody asked for, driven badly across india.",
+    "travel · road · cars · friendship · banter · silly · warmth · hangout · comfort"
+  ],
+  "Top Gear Patagonia Special": [
+    "the last long one. the road runs out and the mood turns.",
+    "travel · road · cars · friendship · banter · nature · grief · hangout · comfort"
+  ],
+  "Paterson": [
+    "a bus driver writes poems on his lunch break and the week simply repeats.",
+    "quiet · work · art · warmth · marriage · hangout · city · tender"
+  ],
+  "Frances Ha": [
+    "a dancer who is not making it, in black and white, still funny.",
+    "youth · city · friendship · work · banter · loneliness · tender · music"
+  ],
+  "Marriage Story": [
+    "a divorce written so both of them are right.",
+    "marriage · grief · craft · city · bleak · tender · law"
+  ],
+  "Out of Sight": [
+    "a bank robber and a marshal, stuck in a car boot, and it stays charming.",
+    "crime · romance · cool · banter · heist · craft · con"
+  ],
+  "The Limey": [
+    "a father walks into los angeles to ask who killed his daughter, cut like a memory.",
+    "revenge · grief · crime · craft · memory · city · cool"
+  ],
+  "No Sudden Move": [
+    "1954 detroit, a simple job, and everybody is lying.",
+    "heist · crime · period · ensemble · con · money · dread"
+  ],
+  "Kimi": [
+    "ninety minutes. a shut-in hears a crime through a smart speaker.",
+    "procedure · city · dread · machines · loneliness · chase"
+  ],
+  "Before Sunset": [
+    "nine years on, one walk through paris, in real time.",
+    "romance · travel · quiet · language · tender · city · hangout"
+  ],
+  "Before Midnight": [
+    "the third one, and the hardest. one long argument in greece.",
+    "marriage · romance · travel · language · bleak · tender · craft"
+  ],
+  "Boyhood": [
+    "shot over twelve years with the same boy, and it earns the length.",
+    "family · youth · craft · warmth · memory · nostalgia · school · quiet"
+  ],
+  "Bernie": [
+    "a small-town murder told half as a documentary, played straight.",
+    "small-town · deadpan · crime · absurd · satire · warmth · silly"
+  ],
+  "School of Rock": [
+    "a failed musician teaches a class of kids to play and means it.",
+    "music · kids · school · warmth · comfort · underdog · silly"
+  ],
+  "The Banshees of Inisherin": [
+    "one man stops speaking to the other and neither will back down.",
+    "friendship · grief · small-town · bleak · absurd · craft · tender"
+  ],
+  "Calvary": [
+    "a good priest is given one week to live, and it is funnier than that sounds.",
+    "religion · grief · small-town · banter · bleak · craft · tender"
+  ],
+  "In the Loop": [
+    "the iraq war run by people shouting in corridors. the swearing is the craft.",
+    "satire · politics · farce · ensemble · banter · work · silly"
+  ],
+  "Monty Python and the Holy Grail": [
+    "the cleese bench at full strength, ninety-one minutes, no plot to speak of.",
+    "farce · absurd · silly · ensemble · comfort · travel · period"
+  ],
+  "Life of Brian": [
+    "a man mistaken for a messiah, and nobody will let him say otherwise.",
+    "farce · satire · religion · absurd · ensemble · silly · period"
+  ],
+  "Withnail and I": [
+    "two out-of-work actors go to the country and it does not help.",
+    "hangout · friendship · absurd · bleak · banter · travel · period · tender"
+  ],
+  "Kind Hearts and Coronets": [
+    "a man murders his way up a family tree, politely.",
+    "farce · crime · deadpan · period · class · absurd · craft"
+  ],
+  "Four Lions": [
+    "four incompetent men plan an attack, and the film refuses to look away.",
+    "satire · farce · absurd · bleak · ensemble · silly · politics"
+  ],
+  "Submarine": [
+    "a boy in wales narrates his own adolescence like a film he is directing.",
+    "youth · school · deadpan · romance · craft · tender · small-town"
+  ],
+  "Attack the Block": [
+    "a south london estate fights off an alien landing.",
+    "monsters · youth · city · survival · banter · spectacle · loud"
+  ],
+  "Paddington 2": [
+    "a bear goes to prison and improves it.",
+    "warmth · comfort · kids · farce · city · tender · silly"
+  ],
+  "Do the Right Thing": [
+    "one block, one hot day, and the heat is the plot.",
+    "city · ensemble · class · politics · summer · craft · music · loud"
+  ],
+  "25th Hour": [
+    "a man's last day before prison, spent saying goodbye to a city.",
+    "grief · city · friendship · bleak · craft · quiet · crime"
+  ],
+  "Malcolm X": [
+    "a whole life, told at full length, and it holds.",
+    "politics · period · craft · religion · ensemble · loud"
+  ],
+  "Jaws": [
+    "three men on a boat that is too small, and one of them tells a story about a ship.",
+    "sea · monsters · survival · brotherhood · dread · craft · summer"
+  ],
+  "Close Encounters of the Third Kind": [
+    "a man cannot explain the shape in his head and follows it anyway.",
+    "space · obsession · spectacle · family · warmth · craft · music"
+  ],
+  "Munich": [
+    "a team is sent to kill and comes back hollowed out.",
+    "revenge · procedure · politics · dread · bleak · travel · craft"
+  ],
+  "The Fabelmans": [
+    "a boy finds out what a camera can prove about his own family.",
+    "family · art · craft · youth · grief · warmth · tender"
+  ],
+  "Duel": [
+    "a salesman is chased across the desert by a truck with no visible driver.",
+    "chase · cars · road · desert · dread · survival · quiet"
+  ],
+  "Scott Pilgrim vs. the World": [
+    "a boy fights seven exes, drawn as a video game.",
+    "youth · fights · music · absurd · craft · silly · loud · romance"
+  ],
+  "The Sparks Brothers": [
+    "fifty years of a band almost nobody your age knows.",
+    "music · art · hangout · nostalgia · craft · banter"
+  ],
+  "Boy": [
+    "a kid in rural new zealand meets the father he invented.",
+    "kids · family · warmth · small-town · tender · silly · grief"
+  ],
+  "Jojo Rabbit": [
+    "a boy in the hitler youth finds a girl in the wall.",
+    "war · kids · farce · satire · warmth · tender · absurd"
+  ],
+  "Inside Llewyn Davis": [
+    "a folk singer goes in a circle and does not get anywhere.",
+    "music · loneliness · bleak · travel · craft · city · quiet · art"
+  ],
+  "Miller's Crossing": [
+    "a man plays every side of a gang war and keeps his hat.",
+    "crime · period · craft · cool · guns · ensemble · deadpan"
+  ],
+  "Raising Arizona": [
+    "a couple steals a baby because they cannot have one.",
+    "farce · absurd · family · chase · silly · warmth · small-town"
+  ],
+  "O Brother, Where Art Thou?": [
+    "three convicts wander the depression south singing.",
+    "travel · road · music · farce · ensemble · absurd · period · comfort"
+  ],
+  "True Grit": [
+    "a girl hires a drunk marshal to fetch her father's killer.",
+    "revenge · travel · period · banter · craft · underdog · nature"
+  ],
+  "Children of Men": [
+    "no children have been born for eighteen years, and the camera does not cut.",
+    "future · bleak · survival · chase · craft · dread · spectacle"
+  ],
+  "Gattaca": [
+    "a man with the wrong genes borrows a life to get into space.",
+    "future · space · craft · quiet · obsession · con · work"
+  ],
+  "Moon": [
+    "a man alone on a lunar station meets himself.",
+    "space · loneliness · machines · quiet · craft · dread · grief"
+  ],
+  "Ex Machina": [
+    "a coder is invited to test a machine and does not notice he is the test.",
+    "future · machines · dread · craft · con · quiet · language"
+  ],
+  "Annihilation": [
+    "a team walks into a zone that rewrites what walks into it.",
+    "space · dread · spectacle · nature · craft · grief · monsters"
+  ],
+  "Contact": [
+    "a scientist hears a signal and spends her career proving it.",
+    "space · craft · religion · obsession · grief · quiet · language"
+  ],
+  "District 9": [
+    "aliens are living in a johannesburg camp and the paperwork is the horror.",
+    "future · class · satire · monsters · spectacle · politics · loud"
+  ],
+  "2001: A Space Odyssey": [
+    "a machine, a monolith, and no hurry at all.",
+    "space · machines · craft · quiet · dread · art · future"
+  ],
+  "Coherence": [
+    "a dinner party during a comet, and the houses stop matching.",
+    "dread · absurd · ensemble · craft · quiet · future"
+  ],
+  "Primer": [
+    "two engineers build a time machine in a garage and it gets away from them.",
+    "future · machines · work · craft · quiet · dread · procedure"
+  ],
+  "Princess Mononoke": [
+    "a war between a forest and an ironworks, and neither side is wrong.",
+    "animation · nature · war · spectacle · monsters · craft · loud"
+  ],
+  "My Neighbor Totoro": [
+    "two girls move to the country while their mother is ill, and nothing bad happens.",
+    "animation · kids · warmth · nature · comfort · quiet · family · tender"
+  ],
+  "The Boy and the Heron": [
+    "a boy follows a bird into a place built out of grief.",
+    "animation · grief · kids · craft · monsters · quiet · family"
+  ],
+  "The Iron Giant": [
+    "a robot lands in maine and a boy teaches it what it wants to be.",
+    "animation · kids · machines · warmth · tender · small-town · grief"
+  ],
+  "Wolfwalkers": [
+    "a hunter's daughter meets a girl who becomes a wolf at night.",
+    "animation · kids · nature · warmth · craft · friendship · tender"
+  ],
+  "Kubo and the Two Strings": [
+    "stop motion, a paper origami army, and a story about remembering.",
+    "animation · craft · memory · monsters · spectacle · grief · travel"
+  ],
+  "Paprika": [
+    "a machine lets a therapist walk into dreams, then the dreams get out.",
+    "animation · future · machines · spectacle · absurd · dread · craft"
+  ],
+  "Robot Dreams": [
+    "a dog builds a robot friend, and there is no dialogue at all.",
+    "animation · loneliness · friendship · warmth · city · tender · quiet · grief"
+  ],
+  "Ernest & Celestine": [
+    "a bear and a mouse who are not supposed to be friends.",
+    "animation · kids · warmth · friendship · comfort · tender · quiet"
+  ],
+  "The Tale of the Princess Kaguya": [
+    "drawn in charcoal lines, and it is about a life going by too fast.",
+    "animation · craft · grief · art · quiet · period · tender"
+  ],
+  "Almost Famous": [
+    "a fifteen year old goes on tour to write about a band and grows up on the bus.",
+    "music · travel · road · youth · warmth · hangout · nostalgia · tender"
+  ],
+  "American Graffiti": [
+    "one night of driving around a town before everyone leaves it.",
+    "hangout · road · cars · youth · nostalgia · music · night · warmth"
+  ],
+  "Y tu mama tambien": [
+    "two boys and an older woman drive to a beach that may not exist.",
+    "road · travel · youth · sea · hangout · tender · grief · summer"
+  ],
+  "Booksmart": [
+    "two girls realise they studied for nothing and try to fix it in one night.",
+    "youth · school · friendship · banter · night · silly · tender · hangout"
+  ],
+  "Swingers": [
+    "men in los angeles give each other terrible advice about women.",
+    "hangout · friendship · banter · city · music · night · tender · silly"
+  ],
+  "Sing Street": [
+    "a boy starts a band in dublin to impress a girl and the songs are good.",
+    "music · youth · school · warmth · underdog · comfort · romance · tender"
+  ],
+  "Once": [
+    "two musicians in dublin make a record and do not make a couple.",
+    "music · romance · city · quiet · tender · craft · art"
+  ],
+  "Eternal Sunshine of the Spotless Mind": [
+    "a couple erase each other and he changes his mind halfway through.",
+    "romance · memory · grief · craft · absurd · tender · future"
+  ],
+  "Lost in Translation": [
+    "two people awake at the wrong hour in a tokyo hotel.",
+    "travel · loneliness · quiet · city · tender · hangout · romance · night"
+  ],
+  "Aftersun": [
+    "a holiday remembered by a daughter who now understands what she saw.",
+    "travel · grief · memory · family · quiet · tender · craft · summer"
+  ],
+  "Past Lives": [
+    "two people who might have been, meeting twenty years late.",
+    "romance · grief · travel · quiet · tender · city · memory"
+  ],
+  "The Farewell": [
+    "a family flies home to say goodbye without telling grandma why.",
+    "family · grief · travel · warmth · food · tender · quiet"
+  ],
+  "Perfect Days": [
+    "a man cleans tokyo toilets, listens to tapes, and is content.",
+    "quiet · work · warmth · city · music · comfort · tender · loneliness"
+  ],
+  "Hell or High Water": [
+    "two brothers rob the bank that is taking their land.",
+    "crime · brotherhood · desert · class · guns · craft · bleak · road"
+  ],
+  "Memories of Murder": [
+    "detectives who are not good enough chase a killer they never catch.",
+    "crime · procedure · bleak · small-town · dread · craft · period"
+  ],
+  "The Handmaiden": [
+    "a con inside a con, told three times, and it keeps turning.",
+    "con · romance · period · craft · spectacle · mystery · art"
+  ],
+  "Drive My Car": [
+    "a director rehearses a play and drives, and the grief comes out on the road.",
+    "grief · road · cars · art · quiet · craft · marriage · tender"
+  ],
+  "Shoplifters": [
+    "a family that is not related by blood, living on what they take.",
+    "family · class · warmth · city · tender · quiet · crime · grief"
+  ],
+  "City of God": [
+    "a favela told over twenty years by a boy with a camera.",
+    "crime · city · ensemble · spectacle · class · craft · loud · youth"
+  ],
+  "Amelie": [
+    "a shy woman fixes strangers' lives instead of her own.",
+    "warmth · city · romance · comfort · craft · quiet · silly · art"
+  ],
+  "Tampopo": [
+    "a widow learns to make ramen, and the film wanders off into food constantly.",
+    "food · absurd · warmth · comfort · farce · craft · silly · hangout"
+  ],
+  "RRR": [
+    "two men, one friendship, and physics as a suggestion.",
+    "spectacle · brotherhood · friendship · loud · music · period · politics · fights"
+  ],
+  "Kumbalangi Nights": [
+    "four brothers in a falling-down house learn to be a family.",
+    "brotherhood · family · warmth · small-town · sea · tender · quiet · hangout"
+  ],
+  "Jaane Bhi Do Yaaro": [
+    "two photographers stumble into corruption and the last act collapses into farce.",
+    "satire · farce · absurd · politics · ensemble · silly · city"
+  ],
+  "Masaan": [
+    "two lives beside the ganges, both held down by shame.",
+    "grief · class · romance · quiet · bleak · tender · craft"
+  ],
+  "Super Deluxe": [
+    "four stories in one day that should not fit together and do.",
+    "ensemble · absurd · craft · bleak · religion · city · tender"
+  ],
+  "Some Like It Hot": [
+    "two musicians hide in a women's band and the plot never lets up.",
+    "farce · con · music · period · banter · silly · comfort · craft"
+  ],
+  "The Apartment": [
+    "a man lends his flat to his bosses and falls for one of their affairs.",
+    "romance · work · city · tender · satire · bleak · craft · period"
+  ],
+  "North by Northwest": [
+    "the wrong man is chased across america, beautifully.",
+    "chase · travel · con · spectacle · banter · cool · period · trains"
+  ],
+  "Rear Window": [
+    "a man with a broken leg watches the courtyard and sees a murder.",
+    "mystery · city · dread · craft · quiet · romance · procedure"
+  ],
+  "12 Angry Men": [
+    "one room, twelve men, one hour and a half.",
+    "courtroom · ensemble · law · procedure · craft · quiet · class"
+  ],
+  "His Girl Friday": [
+    "an editor will not let his reporter quit, and nobody finishes a sentence.",
+    "press · farce · banter · work · period · craft · silly"
+  ],
+  "The Third Man": [
+    "a friend turns up dead in vienna and then does not stay dead.",
+    "mystery · travel · period · craft · bleak · friendship · music · city"
+  ],
+  "Seven Samurai": [
+    "seven men are hired to defend a village and most of them do not live.",
+    "ensemble · war · craft · underdog · period · spectacle · brotherhood"
+  ],
+  "Chinatown": [
+    "a detective pulls one thread and the whole city comes with it.",
+    "mystery · crime · city · bleak · period · craft · procedure · class"
+  ],
+  "The Conversation": [
+    "a surveillance man hears something he cannot stop hearing.",
+    "obsession · dread · work · quiet · craft · machines · loneliness"
+  ],
+  "Dog Day Afternoon": [
+    "a bank robbery goes wrong and becomes a street party.",
+    "heist · city · ensemble · satire · press · loud · summer · craft"
+  ],
+  "All the President's Men": [
+    "two reporters make phone calls for two hours and it is gripping.",
+    "press · procedure · politics · craft · work · quiet · period"
+  ],
+  "Network": [
+    "a news anchor breaks down live and the network sells it.",
+    "satire · press · politics · bleak · craft · loud · work"
+  ],
+  "Butch Cassidy and the Sundance Kid": [
+    "two outlaws run out of country, talking the whole way.",
+    "friendship · travel · road · banter · period · comfort · warmth · guns"
+  ],
+  "Cool Hand Luke": [
+    "a man on a chain gang will not be broken and it costs him.",
+    "underdog · class · ensemble · bleak · period · warmth · craft"
+  ],
+  "The Great Escape": [
+    "men dig three tunnels and the plan is the pleasure.",
+    "heist · ensemble · war · procedure · comfort · brotherhood · craft · music"
+  ],
+  "Singin' in the Rain": [
+    "hollywood learns to talk and the film is delighted about it.",
+    "music · comfort · period · craft · warmth · silly · art · romance"
+  ],
+  "Rififi": [
+    "a half-hour robbery with no music and no dialogue.",
+    "heist · procedure · craft · period · crime · quiet · city"
+  ],
+  "Widows": [
+    "four widows finish the job their husbands died on.",
+    "heist · ensemble · city · class · craft · guns · politics"
+  ],
+  "Pacific Rim": [
+    "giant robots punch giant monsters and the film knows exactly why you came.",
+    "monsters · machines · spectacle · loud · brotherhood · silly · sea"
+  ],
+  "Godzilla": [
+    "the monster is kept off screen until it is worth it.",
+    "monsters · spectacle · dread · loud · machines · sea"
+  ],
+  "Godzilla Minus One": [
+    "postwar japan, a man who ran, and a monster that will not let him.",
+    "monsters · spectacle · grief · war · period · sea · tender · loud"
+  ],
+  "Transformers": [
+    "cars turn into robots, loudly, for two and a half hours.",
+    "machines · cars · spectacle · loud · silly · monsters"
+  ],
+  "Fast Five": [
+    "the one where the series becomes a heist series and gets good.",
+    "heist · cars · ensemble · spectacle · brotherhood · loud · chase"
+  ],
+  "Predator": [
+    "a squad in the jungle is hunted by something better at it.",
+    "jungle · monsters · survival · guns · brotherhood · dread · loud"
+  ],
+  "Aliens": [
+    "the sequel turns the haunted house into a war film.",
+    "monsters · war · space · ensemble · survival · dread · loud"
+  ],
+  "Terminator 2: Judgment Day": [
+    "a machine is sent back to protect the boy it was built to kill.",
+    "machines · future · chase · spectacle · warmth · guns · loud · tender"
+  ],
+  "RoboCop": [
+    "a dead cop is rebuilt as product, and the adverts are the point.",
+    "machines · satire · future · guns · city · bleak · loud"
+  ],
+  "Starship Troopers": [
+    "a recruitment film for a war the film thinks is idiotic.",
+    "satire · war · monsters · spectacle · absurd · loud · politics"
+  ],
+  "The Fifth Element": [
+    "a taxi driver, an opera singer, and a costume budget with no limit.",
+    "future · spectacle · absurd · silly · space · music · loud · cool"
+  ],
+  "Point Break": [
+    "an fbi agent goes undercover with surfers and starts to like them.",
+    "friendship · sea · crime · hangout · cool · guns · summer · chase"
+  ],
+  "The Rock": [
+    "alcatraz, a chemist and an old spy, at maximum volume.",
+    "spectacle · guns · loud · banter · brotherhood · chase · city"
+  ],
+  "Face/Off": [
+    "two men swap faces and both actors play both parts.",
+    "absurd · spectacle · guns · loud · chase · silly · craft"
+  ],
+  "Speed": [
+    "a bus that cannot slow down, and one idea done perfectly.",
+    "chase · spectacle · procedure · loud · city · survival · craft"
+  ],
+  "Lethal Weapon": [
+    "the buddy cop template, written at twenty-two.",
+    "brotherhood · banter · guns · crime · city · comfort · loud"
+  ],
+  "Dredd": [
+    "one tower block, ninety-five minutes, no jokes about the helmet.",
+    "guns · future · spectacle · dread · procedure · bleak · loud"
+  ],
+  "The Raid": [
+    "the fights are the plot, and they are relentless.",
+    "fights · spectacle · survival · loud · procedure · craft"
+  ],
+  "John Wick": [
+    "stuntmen directing, and the world is built in throwaway lines.",
+    "guns · fights · revenge · spectacle · cool · craft · city · night"
+  ],
+  "Kingsman: The Secret Service": [
+    "a spy farce with one church sequence people still argue about.",
+    "farce · spectacle · guns · silly · class · banter · loud · cool"
+  ],
+  "21 Jump Street": [
+    "two cops go back to school and the joke is on them.",
+    "farce · school · banter · brotherhood · silly · youth · loud"
+  ],
+  "Tropic Thunder": [
+    "actors making a war film are dropped into a real one.",
+    "satire · farce · war · ensemble · jungle · silly · absurd · loud"
+  ],
+  "Ronin": [
+    "real cars, real chases, and nobody trusts anybody.",
+    "chase · cars · heist · ensemble · procedure · cool · travel · craft"
+  ],
+  "Master and Commander: The Far Side of the World": [
+    "a ship, a crew, a captain, and the friendship is the point.",
+    "sea · brotherhood · friendship · period · ensemble · craft · music · travel"
+  ],
+  "Warrior": [
+    "two brothers end up in the same tournament and it earns the ending.",
+    "sport · brotherhood · family · fights · grief · underdog · tender"
+  ],
+  "Shin Godzilla": [
+    "a monster comes out of tokyo bay, and the government holds meetings about it.",
+    "monsters · politics · satire · procedure · city · spectacle · deadpan · loud"
+  ],
+  "White Chicks": [
+    "two fbi agents go undercover as white heiresses, and nobody questions it.",
+    "farce · silly · con · loud · absurd · brotherhood"
+  ],
+  "The Ministry of Ungentlemanly Warfare": [
+    "churchill's secret team of misfits goes after a ship supplying the u-boats off west africa.",
+    "war · period · guns · ensemble · brotherhood · sea · loud"
+  ],
+  "The Naked Gun 2025": [
+    "frank drebin's son runs police squad now, and makes the same kind of mess.",
+    "crime · absurd · silly · deadpan · farce"
+  ],
+  "Rush Hour 2": [
+    "the two cops go to hong kong and then las vegas, and never stop talking.",
+    "banter · fights · brotherhood · crime · travel · loud · silly"
+  ],
+  "The Fall Guy": [
+    "a stuntman looks for a missing movie star while trying to win back the director.",
+    "work · romance · fights · chase · banter · spectacle"
+  ],
+  "Johnny English": [
+    "a hopeless british agent is the last one left to guard the crown jewels.",
+    "silly · farce · crime · deadpan · absurd"
+  ],
+  "The Meg": [
+    "a giant prehistoric shark gets out of a deep trench, and one diver goes in after it.",
+    "sea · monsters · survival · loud · spectacle"
+  ],
+  "Rush Hour": [
+    "a hong kong detective and a loud los angeles cop are stuck together on a kidnapping case.",
+    "banter · fights · brotherhood · crime · city · loud"
+  ],
+  "Liar Liar": [
+    "a lawyer who lies for a living cannot lie for one day, because of his son's birthday wish.",
+    "law · courtroom · family · silly · absurd · loud"
+  ],
+  "Beverly Hills Cop": [
+    "a detroit cop goes to beverly hills to find who killed his friend.",
+    "crime · banter · city · chase · guns · cool"
+  ],
+  "Twisters": [
+    "storm chasers in oklahoma try to tame a season of tornadoes.",
+    "nature · survival · spectacle · loud · romance · chase"
+  ],
+  "Geostorm": [
+    "the satellites built to control the weather start trying to kill the earth.",
+    "machines · space · future · spectacle · loud · survival"
+  ],
+  "The A-Team": [
+    "four ex-soldiers framed for a crime break out to clear their names.",
+    "guns · brotherhood · con · loud · chase · fights"
+  ],
+  "The Naked Gun": [
+    "a police lieutenant investigates a plot on the queen and destroys most of the evidence himself.",
+    "crime · absurd · silly · deadpan"
+  ],
+  "Zoolander": [
+    "a male model with two good looks gets brainwashed into assassinating a prime minister.",
+    "absurd · silly · satire · loud"
+  ],
+  "Airplane!": [
+    "a passenger with a fear of flying has to land the plane because everyone who can fly it is sick.",
+    "absurd · silly · ensemble · chase"
+  ],
+  "Bullet Train": [
+    "five assassins, one bullet train, one briefcase everybody wants and nobody can keep.",
+    "fights · absurd · trains · deadpan"
+  ],
+  "The Host": [
+    "a mutated fish drags a girl into the han river, and her deeply unimpressive family goes and gets her back.",
+    "family · monsters · city · revenge"
+  ],
+  "Con Air": [
+    "a plane full of the worst men in prison, and one good one who just wants to go home.",
+    "guns · chase · crime · loud"
+  ],
+  "Nobody": [
+    "a bored suburban dad turns out to have a past, and the past wants a rematch.",
+    "fights · family · revenge · deadpan"
+  ],
+  "The Fast and the Furious": [
+    "an undercover cop falls in with the crew he is supposed to bring down.",
+    "cars · chase · crime · brotherhood"
+  ],
+  "Kong: Skull Island": [
+    "a chopper squad flies into an island that eats helicopters for a hobby.",
+    "jungle · monsters · survival · war"
+  ],
+  "San Andreas": [
+    "california falls into the sea and one rescue pilot dad is somehow enough.",
+    "nature · survival · family · city"
+  ],
+  "Greenland": [
+    "a family drives to a bunker before a comet hits, and the drive is the whole movie's tension.",
+    "survival · family · dread · road"
+  ]
+}

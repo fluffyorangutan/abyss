@@ -1,0 +1,372 @@
+<meta charset="utf-8">
+<title>flicks direction sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Anton&display=swap">
+<style>
+  :root {
+    --pg-bg: #f2f1ee;
+    --pg-ink: #1c1c1a;
+    --pg-ink2: #6d6d68;
+    --pg-line: #d8d7d2;
+    --pg-card: #ffffff;
+  }
+  :root:not([data-theme="light"]) { }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --pg-bg: #171716;
+      --pg-ink: #e6e5e1;
+      --pg-ink2: #93928c;
+      --pg-line: #33332f;
+      --pg-card: #1f1f1d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --pg-bg: #171716;
+    --pg-ink: #e6e5e1;
+    --pg-ink2: #93928c;
+    --pg-line: #33332f;
+    --pg-card: #1f1f1d;
+  }
+
+  body {
+    margin: 0;
+    background: var(--pg-bg);
+    color: var(--pg-ink);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 96px; }
+  .wrap h1 { font-size: 22px; font-weight: 600; margin: 0 0 8px; }
+  .wrap h2 { font-size: 16px; font-weight: 600; margin: 0; }
+  .lede { color: var(--pg-ink2); max-width: 68ch; margin: 0 0 6px; }
+  .night {
+    font: 12px ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--pg-ink2); margin: 16px 0 0;
+  }
+  .dir { margin-top: 56px; }
+  .dirhead { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .eyebrow {
+    font: 11px ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.08em; color: var(--pg-ink2); text-transform: lowercase;
+  }
+  .bet { color: var(--pg-ink2); max-width: 74ch; margin: 6px 0 4px; }
+  .bet b { color: var(--pg-ink); font-weight: 600; }
+  .src { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--pg-ink2); margin: 0 0 16px; }
+  .boardbox { overflow-x: auto; border: 1px solid var(--pg-line); background: var(--pg-card); }
+  .board { width: 960px; box-sizing: border-box; }
+  .verdict { display: flex; gap: 24px; margin-top: 12px; flex-wrap: wrap; }
+  .verdict p { margin: 0; max-width: 44ch; color: var(--pg-ink2); font-size: 13px; }
+  .verdict b { color: var(--pg-ink); font-weight: 600; }
+  .thepick { margin-top: 64px; border-top: 1px solid var(--pg-line); padding-top: 24px; }
+  .thepick p { max-width: 72ch; color: var(--pg-ink2); }
+  .thepick b { color: var(--pg-ink); font-weight: 600; }
+
+  /* ======================================================================
+     direction a · the ruled page
+     ====================================================================== */
+  .da {
+    background: #ffffff; color: #16181c; padding: 0;
+    font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .da-bar { display: flex; align-items: center; gap: 24px; height: 46px; padding: 0 20px; border-bottom: 1px solid #dcdfe4; }
+  .da-mark { font-weight: 600; color: #1b4d3e; letter-spacing: 0.02em; }
+  .da-tabs { display: flex; gap: 4px; flex: 1; }
+  .da-tab { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; color: #6b7280; border-bottom: 2px solid transparent; }
+  .da-tab.on { color: #16181c; border-bottom-color: #1b4d3e; }
+  .da-key { font: 11px/1 ui-monospace, Menlo, monospace; color: #9aa1ab; border: 1px solid #dcdfe4; border-radius: 2px; padding: 2px 4px; }
+  .da-body { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 32px; padding: 24px 20px 32px; }
+  .da-ask h3, .da-picks h3 { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+  .da-row { padding: 8px 0; border-bottom: 1px solid #eceef1; }
+  .da-lab { color: #40454e; font-size: 12px; margin-bottom: 6px; }
+  .da-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .da-chip { min-height: 44px; display: inline-flex; align-items: center; padding: 0 10px; border: 1px solid #dcdfe4; border-radius: 2px; color: #40454e; background: #fff; }
+  .da-chip.on { border-color: #16181c; color: #16181c; box-shadow: inset 0 -2px 0 #1b4d3e; }
+  .da-go { margin-top: 16px; }
+  .da-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #16181c; border-radius: 2px; background: #fff; }
+  /* the things move · the ruling belongs to the container, not the row */
+  .da-ruled {
+    background: repeating-linear-gradient(to bottom, transparent 0, transparent 99px, #eceef1 99px, #eceef1 100px);
+  }
+  .da-pick { height: 100px; display: grid; grid-template-columns: 26px minmax(0,1fr) 90px; gap: 0 10px; align-content: start; padding-top: 12px; box-sizing: border-box; }
+  .da-pick.sel { background: #f7f8f9; box-shadow: inset 3px 0 0 #1b4d3e; }
+  .da-rank { font: 11px/1.6 ui-monospace, Menlo, monospace; color: #9aa1ab; text-align: right; padding-right: 2px; }
+  .da-t { font-size: 15px; font-weight: 600; }
+  .da-t .yr { font-weight: 400; color: #16181c; opacity: 0.4; margin-left: 8px; font-size: 15px; }
+  .da-why { color: #40454e; margin: 2px 0 0; max-width: 66ch; font-size: 13px; }
+  /* right edge reserved · runtime is the only thing that lives there */
+  .da-run { font: 12px/1.8 ui-monospace, Menlo, monospace; color: #6b7280; text-align: right; padding-right: 16px; font-variant-numeric: tabular-nums; }
+  .da-keysline { margin-top: 14px; font-size: 12px; color: #9aa1ab; }
+  .da-keysline b { font: 11px ui-monospace, Menlo, monospace; color: #40454e; font-weight: 400; }
+
+  /* ======================================================================
+     direction b · the sentence speaks
+     ====================================================================== */
+  .db {
+    background: #fdfcf8; color: #1c1b18; padding: 36px 44px 44px;
+    font-family: "Crimson Pro", Georgia, "Times New Roman", serif;
+    font-size: 17px; line-height: 1.45;
+  }
+  .db-bar { display: flex; gap: 28px; align-items: baseline; padding-bottom: 28px; }
+  .db-mark { font-weight: 600; font-size: 17px; }
+  .db-nav { display: flex; gap: 22px; flex: 1; }
+  .db-nav span { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 300; color: #1c1b18; opacity: 0.45; border-bottom: 1px dotted #1c1b18; padding-bottom: 3px; }
+  .db-nav span.on { opacity: 1; font-weight: 500; border-bottom-style: solid; }
+  .db-ask { display: flex; gap: 10px 26px; flex-wrap: wrap; padding: 14px 0 6px; border-top: 1px solid #1c1b18; }
+  .db-ask span { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 300; opacity: 0.45; border-bottom: 1px dotted #1c1b18; padding: 10px 0 3px; }
+  .db-ask span.on { opacity: 1; font-weight: 500; border-bottom-style: solid; }
+  .db-pick { margin-top: 34px; }
+  /* inverted ladder · the sentence floats light and large, the data clicks dark and small */
+  .db-why { font-size: 31px; line-height: 1.24; font-weight: 300; color: #6b675c; max-width: 30ch; margin: 0; text-wrap: pretty; }
+  .db-why b { font-weight: 500; color: #1c1b18; }
+  .db-data { display: flex; gap: 18px; align-items: baseline; margin-top: 10px; font-variant-numeric: tabular-nums; }
+  .db-data .t { font-weight: 600; font-size: 15px; }
+  .db-data .m { font-weight: 400; font-size: 13px; color: #1c1b18; opacity: 0.55; letter-spacing: 0.04em; }
+  .db-acts { display: flex; gap: 22px; margin-top: 10px; }
+  .db-acts span { font-size: 14px; text-decoration: underline; text-underline-offset: 3px; padding: 15px 0; }
+  .db-acts .k { text-decoration: none; opacity: 0.4; font-size: 12px; }
+  .db-more { margin-top: 30px; border-top: 1px solid #1c1b18; padding-top: 4px; }
+  .db-alt { display: flex; gap: 16px; align-items: baseline; padding: 12px 0; border-bottom: 1px dotted rgba(28,27,24,0.4); font-variant-numeric: tabular-nums; }
+  .db-alt .n { font-size: 12px; opacity: 0.4; }
+  .db-alt .t { font-weight: 500; font-size: 16px; }
+  .db-alt .w { font-weight: 300; font-size: 14px; color: #6b675c; flex: 1; }
+  .db-alt .r { font-size: 12px; opacity: 0.55; }
+
+  /* ======================================================================
+     direction c · the dark ladder
+     ====================================================================== */
+  .dc2 {
+    background: oklch(0.22 0.012 85); color: oklch(0.95 0.018 95); padding: 0;
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .dc2-bar { display: flex; align-items: center; gap: 24px; height: 48px; padding: 0 20px; border-bottom: 1px solid oklch(0.95 0.018 95 / 0.12); }
+  .dc2-mark { font-weight: 600; }
+  .dc2-tabs { display: flex; gap: 18px; flex: 1; }
+  .dc2-tab { color: oklch(0.95 0.018 95 / 0.55); padding: 12px 0; }
+  .dc2-tab.on { color: oklch(0.95 0.018 95); }
+  .dc2-body { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 32px; padding: 24px 20px 32px; }
+  .dc2-lab { font-size: 12px; color: oklch(0.95 0.018 95 / 0.55); margin: 14px 0 6px; }
+  .dc2-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .dc2-chip { min-height: 44px; display: inline-flex; align-items: center; padding: 0 10px; border: 1px solid oklch(0.95 0.018 95 / 0.14); border-radius: 2px; color: oklch(0.95 0.018 95 / 0.6); }
+  /* emphasis pushes the surface down, not up · inset, darker than the canvas */
+  .dc2-chip.on { color: oklch(0.95 0.018 95); border-color: transparent; background: oklch(0.17 0.012 85); box-shadow: inset 0 2px 10px oklch(0 0 0 / 0.35); font-weight: 600; }
+  .dc2-go { margin-top: 20px; }
+  /* the filled control takes its label from the canvas colour */
+  .dc2-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: oklch(0.95 0.018 95); color: oklch(0.22 0.012 85); border-radius: 2px; font-weight: 600; }
+  .dc2-pick { padding: 16px 16px 16px 14px; border-top: 1px solid oklch(0.95 0.018 95 / 0.12); }
+  .dc2-pick.sel { background: oklch(0.17 0.012 85); box-shadow: inset 0 2px 12px oklch(0 0 0 / 0.3); border-top-color: transparent; border-radius: 2px; }
+  .dc2-head { display: flex; gap: 12px; align-items: baseline; font-variant-numeric: tabular-nums; }
+  .dc2-t { font-size: 16px; font-weight: 600; }
+  .dc2-m { font-size: 12px; color: oklch(0.95 0.018 95 / 0.45); }
+  .dc2-why { color: oklch(0.95 0.018 95 / 0.72); max-width: 62ch; margin: 6px 0 0; font-size: 13px; }
+  .dc2-acts { display: flex; gap: 18px; margin-top: 10px; font-size: 13px; }
+  .dc2-acts span { color: oklch(0.95 0.018 95 / 0.6); border-bottom: 1px solid oklch(0.95 0.018 95 / 0.25); padding: 6px 0 2px; }
+  .dc2-acts .k { border: 0; color: oklch(0.95 0.018 95 / 0.35); font: 11px ui-monospace, Menlo, monospace; }
+
+  /* ======================================================================
+     direction d · the flyer
+     ====================================================================== */
+  .dd {
+    background: #f6f3ec; color: #22392e; padding: 32px 40px 40px;
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .dd-top { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 3px solid #22392e; padding-bottom: 10px; }
+  .dd-mark { font-family: Anton, "Arial Narrow", Impact, sans-serif; font-size: 26px; letter-spacing: 0.02em; text-transform: uppercase; }
+  .dd-night { font: 12px ui-monospace, Menlo, monospace; color: #22392e; }
+  .dd-night b { color: #d1288f; font-weight: 700; }
+  .dd-grid { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 0 32px; }
+  .dd-pick { border-bottom: 1px solid #22392e; padding: 20px 0 16px; }
+  .dd-rank { font-family: Anton, "Arial Narrow", Impact, sans-serif; font-size: 18px; color: #d1288f; }
+  /* misregistration on display type only · never on anything tappable */
+  .dd-t { font-family: Anton, "Arial Narrow", Impact, sans-serif; font-size: 46px; line-height: 1.02; text-transform: uppercase; letter-spacing: 0.01em; margin: 2px 0 6px; text-shadow: 2px 2px 0 rgba(209, 40, 143, 0.55); }
+  .dd-meta { font: 12px ui-monospace, Menlo, monospace; color: #22392e; font-variant-numeric: tabular-nums; }
+  .dd-why { margin: 8px 0 0; max-width: 60ch; font-size: 13px; color: #22392e; }
+  .dd-acts { display: flex; gap: 10px; margin-top: 12px; }
+  .dd-acts span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 2px solid #22392e; font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .dd-acts span.hot { background: #d1288f; border-color: #d1288f; color: #f6f3ec; }
+  /* the margin as a second voice · the hooks live here and never interrupt */
+  .dd-margin { border-left: 1px solid #22392e; padding: 20px 0 0 20px; }
+  .dd-note { font-style: italic; font-size: 13px; color: #22392e; margin: 0 0 22px; }
+  .dd-note b { font-style: normal; font: 11px ui-monospace, Menlo, monospace; color: #d1288f; display: block; margin-bottom: 2px; }
+</style>
+
+<div class="wrap">
+  <h1>flicks · direction sheet 1</h1>
+  <p class="lede">four ways the ui pass could go. each board is the same real night rendered in that direction, so the comparison is fair. all boards keep the ux contract: rank with numbers, explain in sentences, no match percentage, keys everywhere, targets 44px and up.</p>
+  <p class="night">the night on every board · friend · under 2:15 · tv + good speakers · smart + dry</p>
+
+  <!-- ==================== direction a ==================== -->
+  <section class="dir">
+    <div class="dirhead"><span class="eyebrow">direction a</span><h2>the ruled page</h2></div>
+    <p class="bet"><b>the bet:</b> the app is a ledger page that exists before anything is written on it. the ruling belongs to the container, not the rows; one green ink with a countable job list; everything else is black at some alpha. the current ux pass, matured instead of replaced.</p>
+    <div class="boardbox"><div class="board da">
+      <div class="da-bar">
+        <span class="da-mark">flicks</span>
+        <div class="da-tabs">
+          <span class="da-tab on"><span class="da-key">1</span>tonight</span>
+          <span class="da-tab"><span class="da-key">2</span>log</span>
+          <span class="da-tab"><span class="da-key">3</span>rapid fire</span>
+          <span class="da-tab"><span class="da-key">4</span>ledger</span>
+          <span class="da-tab"><span class="da-key">5</span>profile</span>
+        </div>
+      </div>
+      <div class="da-body">
+        <div class="da-ask">
+          <h3>what are we watching</h3>
+          <div class="da-row"><div class="da-lab">time</div><div class="da-chips"><span class="da-chip">under 90</span><span class="da-chip on">under 2:15</span><span class="da-chip">under 3</span><span class="da-chip">whatever</span></div></div>
+          <div class="da-row"><div class="da-lab">screen</div><div class="da-chips"><span class="da-chip">laptop</span><span class="da-chip on">tv + good speakers</span><span class="da-chip">tv</span><span class="da-chip">cinema</span></div></div>
+          <div class="da-row"><div class="da-lab">company</div><div class="da-chips"><span class="da-chip">solo</span><span class="da-chip on">friend</span><span class="da-chip">dumb friend</span><span class="da-chip">smart friend</span><span class="da-chip">group</span></div></div>
+          <div class="da-row"><div class="da-lab">register</div><div class="da-chips"><span class="da-chip">no preference</span><span class="da-chip">mad fun</span><span class="da-chip on">smart + dry</span><span class="da-chip">boys</span></div></div>
+          <div class="da-go"><span class="da-btn">show me three</span></div>
+        </div>
+        <div class="da-picks">
+          <h3>three answers</h3>
+          <div class="da-ruled">
+            <div class="da-pick sel">
+              <span class="da-rank">1</span>
+              <div><div class="da-t">In the Loop<span class="yr">2009</span></div>
+              <p class="da-why">smart dry writing, where you put arrested development 9.4 and fawlty towers 9.2 · armando iannucci directed it, and you follow the name</p></div>
+              <span class="da-run">106 min</span>
+            </div>
+            <div class="da-pick">
+              <span class="da-rank">2</span>
+              <div><div class="da-t">Withnail and I<span class="yr">1987</span></div>
+              <p class="da-why">hangout or vibe picture, where you put lebowski 9.3 and dazed 9.1 · also smart dry writing</p></div>
+              <span class="da-run">107 min</span>
+            </div>
+            <div class="da-pick">
+              <span class="da-rank">3</span>
+              <div><div class="da-t">Miller's Crossing<span class="yr">1990</span></div>
+              <p class="da-why">ensemble, everyone gets a turn, where you put knives out 8.5 and ocean's 8.5 · also smart dry writing</p></div>
+              <span class="da-run">115 min</span>
+            </div>
+          </div>
+          <p class="da-keysline"><b>w</b> watch it · <b>n</b> not tonight · <b>x</b> never · <b>↑↓</b> move</p>
+        </div>
+      </div>
+    </div></div>
+    <div class="verdict">
+      <p><b>why this one:</b> the least distance from what is built. the row module, the reserved right edge and the accent job list turn the ux pass into a system without touching the bones.</p>
+      <p><b>the tradeoff:</b> quietest of the four. it reads as a well-made tool, not as nevil's tool. character rests on copy alone.</p>
+    </div>
+  </section>
+
+  <!-- ==================== direction b ==================== -->
+  <section class="dir">
+    <div class="dirhead"><span class="eyebrow">direction b</span><h2>the sentence speaks</h2></div>
+    <p class="bet"><b>the bet:</b> the why line is the product, so it becomes the biggest thing on the screen. one serif family carries everything through case and weight; the film data clicks small and darkest; no boxes anywhere. state is dotted against solid, never a fill.</p>
+    <div class="boardbox"><div class="board db">
+      <div class="db-bar">
+        <span class="db-mark">flicks</span>
+        <div class="db-nav"><span class="on">tonight</span><span>log</span><span>rapid fire</span><span>ledger</span><span>profile</span></div>
+      </div>
+      <div class="db-ask">
+        <span>under 90</span><span class="on">under 2:15</span><span>under 3</span><span>whatever</span>
+        <span class="on">tv + good speakers</span><span>laptop</span>
+        <span class="on">friend</span><span>solo</span><span>group</span>
+        <span class="on">smart + dry</span><span>mad fun</span><span>boys</span>
+      </div>
+      <div class="db-pick">
+        <p class="db-why">smart dry writing, where you put <b>arrested development 9.4</b> and <b>fawlty towers 9.2</b> · armando iannucci directed it, and you follow the name.</p>
+        <div class="db-data"><span class="t">In the Loop</span><span class="m">2009 · 106 MIN</span><span class="m">WIKIPEDIA · EBERT · NYT</span></div>
+        <div class="db-acts"><span>watch it</span><span class="k">w</span><span>not tonight</span><span class="k">n</span><span>never</span><span class="k">x</span></div>
+      </div>
+      <div class="db-more">
+        <div class="db-alt"><span class="n">2</span><span class="t">Withnail and I</span><span class="w">hangout, where you put lebowski 9.3 and dazed 9.1</span><span class="r">1987 · 107 MIN</span></div>
+        <div class="db-alt"><span class="n">3</span><span class="t">Miller's Crossing</span><span class="w">ensemble, where you put knives out 8.5 and ocean's 8.5</span><span class="r">1990 · 115 MIN</span></div>
+      </div>
+    </div></div>
+    <div class="verdict">
+      <p><b>why this one:</b> it commits to what makes flicks unlike every tracker: the reason is the interface. the inverted ladder (statement floats, data clicks).</p>
+      <p><b>the tradeoff:</b> the biggest rebuild of the four, and the sentence must always be good; a weak why line at 31px has nowhere to hide.</p>
+    </div>
+  </section>
+
+  <!-- ==================== direction c ==================== -->
+  <section class="dir">
+    <div class="dirhead"><span class="eyebrow">direction c</span><h2>the dark ladder</h2></div>
+    <p class="bet"><b>the bet:</b> a film app is used in a dark room, so the app is a dark room. one warm hue arc decided once, a two-rung ink ladder, zero glow. selection pushes the surface down instead of lifting it, and the one filled button takes its label from the canvas colour.</p>
+    <div class="boardbox"><div class="board dc2">
+      <div class="dc2-bar">
+        <span class="dc2-mark">flicks</span>
+        <div class="dc2-tabs"><span class="dc2-tab on">tonight</span><span class="dc2-tab">log</span><span class="dc2-tab">rapid fire</span><span class="dc2-tab">ledger</span><span class="dc2-tab">profile</span></div>
+      </div>
+      <div class="dc2-body">
+        <div>
+          <div class="dc2-lab">time</div><div class="dc2-chips"><span class="dc2-chip">under 90</span><span class="dc2-chip on">under 2:15</span><span class="dc2-chip">under 3</span><span class="dc2-chip">whatever</span></div>
+          <div class="dc2-lab">screen</div><div class="dc2-chips"><span class="dc2-chip">laptop</span><span class="dc2-chip on">tv + good speakers</span><span class="dc2-chip">tv</span><span class="dc2-chip">cinema</span></div>
+          <div class="dc2-lab">company</div><div class="dc2-chips"><span class="dc2-chip">solo</span><span class="dc2-chip on">friend</span><span class="dc2-chip">group</span></div>
+          <div class="dc2-lab">register</div><div class="dc2-chips"><span class="dc2-chip">mad fun</span><span class="dc2-chip on">smart + dry</span><span class="dc2-chip">boys</span></div>
+          <div class="dc2-go"><span class="dc2-btn">show me three</span></div>
+        </div>
+        <div>
+          <div class="dc2-pick sel">
+            <div class="dc2-head"><span class="dc2-t">In the Loop</span><span class="dc2-m">2009 · 106 min</span></div>
+            <p class="dc2-why">smart dry writing, where you put arrested development 9.4 and fawlty towers 9.2 · armando iannucci directed it, and you follow the name</p>
+            <div class="dc2-acts"><span>watch it</span><span class="k">w</span><span>not tonight</span><span class="k">n</span><span>never</span><span class="k">x</span></div>
+          </div>
+          <div class="dc2-pick">
+            <div class="dc2-head"><span class="dc2-t">Withnail and I</span><span class="dc2-m">1987 · 107 min</span></div>
+            <p class="dc2-why">hangout or vibe picture, where you put lebowski 9.3 and dazed 9.1 · also smart dry writing</p>
+          </div>
+          <div class="dc2-pick">
+            <div class="dc2-head"><span class="dc2-t">Miller's Crossing</span><span class="dc2-m">1990 · 115 min</span></div>
+            <p class="dc2-why">ensemble, everyone gets a turn, where you put knives out 8.5 and ocean's 8.5 · also smart dry writing</p>
+          </div>
+        </div>
+      </div>
+    </div></div>
+    <div class="verdict">
+      <p><b>why this one:</b> it fits the hour the app is actually open. the mechanics (hue arc, no glow, inset selection, canvas-coloured button label) are all measured moves from the night study.</p>
+      <p><b>the tradeoff:</b> dark ink ladders hold two or three rungs, so the ledger table and the chart get harder to keep legible.</p>
+    </div>
+  </section>
+
+  <!-- ==================== direction d ==================== -->
+  <section class="dir">
+    <div class="dirhead"><span class="eyebrow">direction d</span><h2>the flyer</h2></div>
+    <p class="bet"><b>the bet:</b> movie night is an event, so the picks print like a gig flyer. two inks chosen hard, condensed caps for titles only, misregistration on display type and never on anything tappable, and the hooks run in the margin as a second voice. loud on top, strict grid underneath.</p>
+    <div class="boardbox"><div class="board dd">
+      <div class="dd-top">
+        <span class="dd-mark">flicks</span>
+        <span class="dd-night">tonight · friend · under 2:15 · tv + good speakers · <b>smart + dry</b></span>
+      </div>
+      <div class="dd-grid">
+        <div>
+          <div class="dd-pick">
+            <span class="dd-rank">01</span>
+            <div class="dd-t">In the Loop</div>
+            <div class="dd-meta">2009 · 106 min · wikipedia · ebert · nyt</div>
+            <p class="dd-why">smart dry writing, where you put arrested development 9.4 and fawlty towers 9.2 · armando iannucci directed it, and you follow the name</p>
+            <div class="dd-acts"><span class="hot">watch it · w</span><span>not tonight · n</span><span>never · x</span></div>
+          </div>
+          <div class="dd-pick">
+            <span class="dd-rank">02</span>
+            <div class="dd-t">Withnail and I</div>
+            <div class="dd-meta">1987 · 107 min · wikipedia · ebert · nyt</div>
+            <p class="dd-why">hangout or vibe picture, where you put lebowski 9.3 and dazed 9.1 · also smart dry writing</p>
+          </div>
+          <div class="dd-pick" style="border-bottom: 0;">
+            <span class="dd-rank">03</span>
+            <div class="dd-t">Miller's Crossing</div>
+            <div class="dd-meta">1990 · 115 min · wikipedia · ebert · nyt</div>
+            <p class="dd-why">ensemble, everyone gets a turn, where you put knives out 8.5 and ocean's 8.5 · also smart dry writing</p>
+          </div>
+        </div>
+        <div class="dd-margin">
+          <p class="dd-note"><b>01</b>the death of stalin writer, aimed at the iraq war. the swearing is the craft.</p>
+          <p class="dd-note"><b>02</b>two out-of-work actors go to the country by mistake. the lines get quoted for life.</p>
+          <p class="dd-note"><b>03</b>gangster film where the dialogue is the plot. every line is doing work.</p>
+        </div>
+      </div>
+    </div></div>
+    <div class="verdict">
+      <p><b>why this one:</b> the only board with a pulse you can hear. it matches the boys register and the fact that this is a toy for one person, built for fun.</p>
+      <p><b>the tradeoff:</b> loud is a mood, and the app is opened on quiet nights too. the ledger and profile pages fight this direction hard; it may only fit as a print mode or a party skin, not the whole app.</p>
+    </div>
+  </section>
+
+  <div class="thepick">
+    <h2>my call</h2>
+    <p><b>b, with a's table discipline underneath it.</b> the ux contract already says the sentence is the product; b is the only direction that spends the whole budget on that. the ledger and rapid fire keep a's ruled-page mechanics, so density never fights the serif. c stays available later as a night mode built on the same ladder. d is a costume: worth keeping as an idea for one loud gesture (the big score numeral), not as the app.</p>
+    <p>if none of these lands, say which board is closest and what is wrong with it. sheet 2 explores from there.</p>
+  </div>
+</div>

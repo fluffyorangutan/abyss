@@ -1,0 +1,5799 @@
+{
+  "version": 1,
+  "created": "2026-08-21",
+  "movies": {
+    "arrival-2016": {
+      "id": "arrival-2016",
+      "title": "Arrival",
+      "year": 2016,
+      "runtime_min": 116,
+      "director": "Denis Villeneuve",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-matrix-1999": {
+      "id": "the-matrix-1999",
+      "title": "The Matrix",
+      "year": 1999,
+      "runtime_min": 136,
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "interstellar-2014": {
+      "id": "interstellar-2014",
+      "title": "Interstellar",
+      "year": 2014,
+      "runtime_min": 169,
+      "director": "Christopher Nolan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "emotional_craft",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "spirited-away-2001": {
+      "id": "spirited-away-2001",
+      "title": "Spirited Away",
+      "year": 2001,
+      "runtime_min": 125,
+      "director": "Hayao Miyazaki",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": true,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "arrested-development-s1-3-2003": {
+      "id": "arrested-development-s1-3-2003",
+      "title": "Arrested Development S1-3",
+      "year": 2003,
+      "runtime_min": null,
+      "director": null,
+      "writers": [
+        "Mitchell Hurwitz"
+      ],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "spider-man-into-the-spider-verse-2018": {
+      "id": "spider-man-into-the-spider-verse-2018",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "runtime_min": 117,
+      "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+      "writers": [
+        "Phil Lord"
+      ],
+      "cast": [],
+      "countries": [],
+      "animation": true,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "parasite-2019": {
+      "id": "parasite-2019",
+      "title": "Parasite",
+      "year": 2019,
+      "runtime_min": 132,
+      "director": "Bong Joon-ho",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "heat-1995": {
+      "id": "heat-1995",
+      "title": "Heat",
+      "year": 1995,
+      "runtime_min": 170,
+      "director": "Michael Mann",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "spectacle",
+        "heist"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "jurassic-park-1993": {
+      "id": "jurassic-park-1993",
+      "title": "Jurassic Park",
+      "year": 1993,
+      "runtime_min": 127,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "comfort"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-big-lebowski-1998": {
+      "id": "the-big-lebowski-1998",
+      "title": "The Big Lebowski",
+      "year": 1998,
+      "runtime_min": 117,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "smart_dry",
+        "comfort"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "whiplash-2014": {
+      "id": "whiplash-2014",
+      "title": "Whiplash",
+      "year": 2014,
+      "runtime_min": 106,
+      "director": "Damien Chazelle",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "toy-story-3-2010": {
+      "id": "toy-story-3-2010",
+      "title": "Toy Story 3",
+      "year": 2010,
+      "runtime_min": 103,
+      "director": "Lee Unkrich",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": true,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft",
+        "sequel"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "up-2009": {
+      "id": "up-2009",
+      "title": "Up",
+      "year": 2009,
+      "runtime_min": 96,
+      "director": "Pete Docter",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": true,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "sinners-2025": {
+      "id": "sinners-2025",
+      "title": "Sinners",
+      "year": 2025,
+      "runtime_min": null,
+      "director": "Ryan Coogler",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "andor-2022": {
+      "id": "andor-2022",
+      "title": "Andor",
+      "year": 2022,
+      "runtime_min": null,
+      "director": null,
+      "writers": [
+        "Tony Gilroy"
+      ],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "smart_dry",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "fawlty-towers-1975": {
+      "id": "fawlty-towers-1975",
+      "title": "Fawlty Towers",
+      "year": 1975,
+      "runtime_min": null,
+      "director": null,
+      "writers": [
+        "John Cleese",
+        "Connie Booth"
+      ],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "inception-2010": {
+      "id": "inception-2010",
+      "title": "Inception",
+      "year": 2010,
+      "runtime_min": 148,
+      "director": "Christopher Nolan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "heist",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "e-t-the-extra-terrestrial-1982": {
+      "id": "e-t-the-extra-terrestrial-1982",
+      "title": "E.T. the Extra-Terrestrial",
+      "year": 1982,
+      "runtime_min": 115,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "comfort"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "saving-private-ryan-1998": {
+      "id": "saving-private-ryan-1998",
+      "title": "Saving Private Ryan",
+      "year": 1998,
+      "runtime_min": 169,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "la-la-land-2016": {
+      "id": "la-la-land-2016",
+      "title": "La La Land",
+      "year": 2016,
+      "runtime_min": 128,
+      "director": "Damien Chazelle",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "dazed-and-confused-1993": {
+      "id": "dazed-and-confused-1993",
+      "title": "Dazed and Confused",
+      "year": 1993,
+      "runtime_min": 102,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "comfort"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "blackkklansman-2018": {
+      "id": "blackkklansman-2018",
+      "title": "BlacKkKlansman",
+      "year": 2018,
+      "runtime_min": 135,
+      "director": "Spike Lee",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "what-we-do-in-the-shadows-2014": {
+      "id": "what-we-do-in-the-shadows-2014",
+      "title": "What We Do in the Shadows",
+      "year": 2014,
+      "runtime_min": 86,
+      "director": "Taika Waititi, Jemaine Clement",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-dark-knight-2008": {
+      "id": "the-dark-knight-2008",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "runtime_min": 152,
+      "director": "Christopher Nolan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "oppenheimer-2023": {
+      "id": "oppenheimer-2023",
+      "title": "Oppenheimer",
+      "year": 2023,
+      "runtime_min": 180,
+      "director": "Christopher Nolan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "emotional_craft",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "raiders-of-the-lost-ark-1981": {
+      "id": "raiders-of-the-lost-ark-1981",
+      "title": "Raiders of the Lost Ark",
+      "year": 1981,
+      "runtime_min": 115,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "comfort"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "obsession": {
+      "id": "obsession",
+      "title": "Obsession",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "goodfellas-1990": {
+      "id": "goodfellas-1990",
+      "title": "Goodfellas",
+      "year": 1990,
+      "runtime_min": 146,
+      "director": "Martin Scorsese",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "mad-max-fury-road-2015": {
+      "id": "mad-max-fury-road-2015",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "runtime_min": 120,
+      "director": "George Miller",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "blade-runner-2049-2017": {
+      "id": "blade-runner-2049-2017",
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "runtime_min": 164,
+      "director": "Denis Villeneuve",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle",
+        "sequel"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "dune-2021": {
+      "id": "dune-2021",
+      "title": "Dune",
+      "year": 2021,
+      "runtime_min": 155,
+      "director": "Denis Villeneuve",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "before-sunrise-1995": {
+      "id": "before-sunrise-1995",
+      "title": "Before Sunrise",
+      "year": 1995,
+      "runtime_min": 101,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "hangout"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-grand-budapest-hotel-2014": {
+      "id": "the-grand-budapest-hotel-2014",
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "runtime_min": 99,
+      "director": "Wes Anderson",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "ensemble",
+        "farce"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "in-bruges-2008": {
+      "id": "in-bruges-2008",
+      "title": "In Bruges",
+      "year": 2008,
+      "runtime_min": 107,
+      "director": "Martin McDonagh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "everybody-wants-some-2016": {
+      "id": "everybody-wants-some-2016",
+      "title": "Everybody Wants Some!!",
+      "year": 2016,
+      "runtime_min": 117,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-godfather-1972": {
+      "id": "the-godfather-1972",
+      "title": "The Godfather",
+      "year": 1972,
+      "runtime_min": 175,
+      "director": "Francis Ford Coppola",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-departed-2006": {
+      "id": "the-departed-2006",
+      "title": "The Departed",
+      "year": 2006,
+      "runtime_min": 151,
+      "director": "Martin Scorsese",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "ratatouille-2007": {
+      "id": "ratatouille-2007",
+      "title": "Ratatouille",
+      "year": 2007,
+      "runtime_min": 111,
+      "director": "Brad Bird",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": true,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "hot-fuzz-2007": {
+      "id": "hot-fuzz-2007",
+      "title": "Hot Fuzz",
+      "year": 2007,
+      "runtime_min": 121,
+      "director": "Edgar Wright",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-karate-kid-2010": {
+      "id": "the-karate-kid-2010",
+      "title": "The Karate Kid",
+      "year": 2010,
+      "runtime_min": 140,
+      "director": "Harald Zwart",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "comfort"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "knives-out-2019": {
+      "id": "knives-out-2019",
+      "title": "Knives Out",
+      "year": 2019,
+      "runtime_min": 130,
+      "director": "Rian Johnson",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "ocean-s-eleven-2001": {
+      "id": "ocean-s-eleven-2001",
+      "title": "Ocean's Eleven",
+      "year": 2001,
+      "runtime_min": 116,
+      "director": "Steven Soderbergh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "heist"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "top-gun-maverick-2022": {
+      "id": "top-gun-maverick-2022",
+      "title": "Top Gun: Maverick",
+      "year": 2022,
+      "runtime_min": 130,
+      "director": "Joseph Kosinski",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "sequel"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "everything-everywhere-all-at-once-2022": {
+      "id": "everything-everywhere-all-at-once-2022",
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "runtime_min": 139,
+      "director": "Daniel Kwan, Daniel Scheinert",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-social-network-2010": {
+      "id": "the-social-network-2010",
+      "title": "The Social Network",
+      "year": 2010,
+      "runtime_min": 120,
+      "director": "David Fincher",
+      "writers": [
+        "Aaron Sorkin"
+      ],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "fargo-1996": {
+      "id": "fargo-1996",
+      "title": "Fargo",
+      "year": 1996,
+      "runtime_min": 98,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "minority-report-2002": {
+      "id": "minority-report-2002",
+      "title": "Minority Report",
+      "year": 2002,
+      "runtime_min": 145,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "inside-man-2006": {
+      "id": "inside-man-2006",
+      "title": "Inside Man",
+      "year": 2006,
+      "runtime_min": 129,
+      "director": "Spike Lee",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-death-of-stalin-2017": {
+      "id": "the-death-of-stalin-2017",
+      "title": "The Death of Stalin",
+      "year": 2017,
+      "runtime_min": 107,
+      "director": "Armando Iannucci",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "farce",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "seven-psychopaths-2012": {
+      "id": "seven-psychopaths-2012",
+      "title": "Seven Psychopaths",
+      "year": 2012,
+      "runtime_min": 110,
+      "director": "Martin McDonagh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "meta_story_first",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "a-fish-called-wanda-1988": {
+      "id": "a-fish-called-wanda-1988",
+      "title": "A Fish Called Wanda",
+      "year": 1988,
+      "runtime_min": 108,
+      "director": "Charles Crichton",
+      "writers": [
+        "John Cleese"
+      ],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-fugitive-1993": {
+      "id": "the-fugitive-1993",
+      "title": "The Fugitive",
+      "year": 1993,
+      "runtime_min": 130,
+      "director": "Andrew Davis",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "primal-fear-1996": {
+      "id": "primal-fear-1996",
+      "title": "Primal Fear",
+      "year": 1996,
+      "runtime_min": 129,
+      "director": "Gregory Hoblit",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "man-of-steel-2013": {
+      "id": "man-of-steel-2013",
+      "title": "Man of Steel",
+      "year": 2013,
+      "runtime_min": 143,
+      "director": "Zack Snyder",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "logan-lucky-2017": {
+      "id": "logan-lucky-2017",
+      "title": "Logan Lucky",
+      "year": 2017,
+      "runtime_min": 118,
+      "director": "Steven Soderbergh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist",
+        "ensemble",
+        "hangout"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "catch-me-if-you-can-2002": {
+      "id": "catch-me-if-you-can-2002",
+      "title": "Catch Me If You Can",
+      "year": 2002,
+      "runtime_min": 141,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "comfort"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "shaun-of-the-dead-2004": {
+      "id": "shaun-of-the-dead-2004",
+      "title": "Shaun of the Dead",
+      "year": 2004,
+      "runtime_min": 99,
+      "director": "Edgar Wright",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "caught-stealing-2025": {
+      "id": "caught-stealing-2025",
+      "title": "Caught Stealing",
+      "year": 2025,
+      "runtime_min": null,
+      "director": "Darren Aronofsky",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "snatch-2000": {
+      "id": "snatch-2000",
+      "title": "Snatch",
+      "year": 2000,
+      "runtime_min": 104,
+      "director": "Guy Ritchie",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "farce",
+        "heist"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "pulp-fiction-1994": {
+      "id": "pulp-fiction-1994",
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "runtime_min": 154,
+      "director": "Quentin Tarantino",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "die-hard-1988": {
+      "id": "die-hard-1988",
+      "title": "Die Hard",
+      "year": 1988,
+      "runtime_min": 132,
+      "director": "John McTiernan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "comfort",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-adventures-of-tintin-2011": {
+      "id": "the-adventures-of-tintin-2011",
+      "title": "The Adventures of Tintin",
+      "year": 2011,
+      "runtime_min": 107,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": true,
+      "tv": false,
+      "tags": [
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "edge-of-tomorrow-2014": {
+      "id": "edge-of-tomorrow-2014",
+      "title": "Edge of Tomorrow",
+      "year": 2014,
+      "runtime_min": 113,
+      "director": "Doug Liman",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-man-from-u-n-c-l-e-2015": {
+      "id": "the-man-from-u-n-c-l-e-2015",
+      "title": "The Man from U.N.C.L.E.",
+      "year": 2015,
+      "runtime_min": 116,
+      "director": "Guy Ritchie",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "heist"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-world-s-end-2013": {
+      "id": "the-world-s-end-2013",
+      "title": "The World's End",
+      "year": 2013,
+      "runtime_min": 109,
+      "director": "Edgar Wright",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "hangout"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-informant-2009": {
+      "id": "the-informant-2009",
+      "title": "The Informant!",
+      "year": 2009,
+      "runtime_min": 108,
+      "director": "Steven Soderbergh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "gone-girl-2014": {
+      "id": "gone-girl-2014",
+      "title": "Gone Girl",
+      "year": 2014,
+      "runtime_min": 149,
+      "director": "David Fincher",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "grim_no_warmth"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "baby-driver-2017": {
+      "id": "baby-driver-2017",
+      "title": "Baby Driver",
+      "year": 2017,
+      "runtime_min": 113,
+      "director": "Edgar Wright",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist",
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "big-fish-2003": {
+      "id": "big-fish-2003",
+      "title": "Big Fish",
+      "year": 2003,
+      "runtime_min": 125,
+      "director": "Tim Burton",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-prestige-2006": {
+      "id": "the-prestige-2006",
+      "title": "The Prestige",
+      "year": 2006,
+      "runtime_min": 130,
+      "director": "Christopher Nolan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "fracture-2007": {
+      "id": "fracture-2007",
+      "title": "Fracture",
+      "year": 2007,
+      "runtime_min": 113,
+      "director": "Gregory Hoblit",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "se7en-1995": {
+      "id": "se7en-1995",
+      "title": "Se7en",
+      "year": 1995,
+      "runtime_min": 127,
+      "director": "David Fincher",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "grim_no_warmth"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "superbad-2007": {
+      "id": "superbad-2007",
+      "title": "Superbad",
+      "year": 2007,
+      "runtime_min": 113,
+      "director": "Greg Mottola",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "broad_comedy",
+        "hangout"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "runaway-jury-2003": {
+      "id": "runaway-jury-2003",
+      "title": "Runaway Jury",
+      "year": 2003,
+      "runtime_min": 127,
+      "director": "Gary Fleder",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "glass-onion-2022": {
+      "id": "glass-onion-2022",
+      "title": "Glass Onion",
+      "year": 2022,
+      "runtime_min": 139,
+      "director": "Rian Johnson",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "smart_dry",
+        "sequel"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-pink-panther-2-2009": {
+      "id": "the-pink-panther-2-2009",
+      "title": "The Pink Panther 2",
+      "year": 2009,
+      "runtime_min": 92,
+      "director": "Harald Zwart",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "broad_comedy",
+        "farce",
+        "sequel"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-pink-panther-2006": {
+      "id": "the-pink-panther-2006",
+      "title": "The Pink Panther",
+      "year": 2006,
+      "runtime_min": 93,
+      "director": "Shawn Levy",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "broad_comedy",
+        "farce"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-nice-guys-2016": {
+      "id": "the-nice-guys-2016",
+      "title": "The Nice Guys",
+      "year": 2016,
+      "runtime_min": 116,
+      "director": "Shane Black",
+      "writers": [],
+      "cast": [
+        "Ryan Gosling"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "farce"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "life-of-pi-2012": {
+      "id": "life-of-pi-2012",
+      "title": "Life of Pi",
+      "year": 2012,
+      "runtime_min": 127,
+      "director": "Ang Lee",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "looper-2012": {
+      "id": "looper-2012",
+      "title": "Looper",
+      "year": 2012,
+      "runtime_min": 119,
+      "director": "Rian Johnson",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "source-code-2011": {
+      "id": "source-code-2011",
+      "title": "Source Code",
+      "year": 2011,
+      "runtime_min": 93,
+      "director": "Duncan Jones",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "kiss-kiss-bang-bang-2005": {
+      "id": "kiss-kiss-bang-bang-2005",
+      "title": "Kiss Kiss Bang Bang",
+      "year": 2005,
+      "runtime_min": 103,
+      "director": "Shane Black",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "meta_story_first",
+        "farce"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "mission-impossible-fallout-2018": {
+      "id": "mission-impossible-fallout-2018",
+      "title": "Mission: Impossible - Fallout",
+      "year": 2018,
+      "runtime_min": 147,
+      "director": "Christopher McQuarrie",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "action_no_feeling",
+        "spectacle",
+        "sequel"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "step-brothers-2008": {
+      "id": "step-brothers-2008",
+      "title": "Step Brothers",
+      "year": 2008,
+      "runtime_min": 98,
+      "director": "Adam McKay",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "broad_comedy"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "napoleon-dynamite-2004": {
+      "id": "napoleon-dynamite-2004",
+      "title": "Napoleon Dynamite",
+      "year": 2004,
+      "runtime_min": 96,
+      "director": "Jared Hess",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "broad_comedy",
+        "hangout"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "burn-after-reading-2008": {
+      "id": "burn-after-reading-2008",
+      "title": "Burn After Reading",
+      "year": 2008,
+      "runtime_min": 96,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "shrug_ending",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-dead-don-t-die-2019": {
+      "id": "the-dead-don-t-die-2019",
+      "title": "The Dead Don't Die",
+      "year": 2019,
+      "runtime_min": 104,
+      "director": "Jim Jarmusch",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "meta_on_nose",
+        "ensemble"
+      ],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "marty-supreme-2025": {
+      "id": "marty-supreme-2025",
+      "title": "Marty Supreme",
+      "year": 2025,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "hunt-for-the-wilderpeople": {
+      "id": "hunt-for-the-wilderpeople",
+      "title": "Hunt for the Wilderpeople",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-secret-life-of-walter-mitty": {
+      "id": "the-secret-life-of-walter-mitty",
+      "title": "The Secret Life of Walter Mitty",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "chef": {
+      "id": "chef",
+      "title": "Chef",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "piku": {
+      "id": "piku",
+      "title": "Piku",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-lunchbox": {
+      "id": "the-lunchbox",
+      "title": "The Lunchbox",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-firm": {
+      "id": "the-firm",
+      "title": "The Firm",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-rainmaker": {
+      "id": "the-rainmaker",
+      "title": "The Rainmaker",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-client": {
+      "id": "the-client",
+      "title": "The Client",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "a-few-good-men": {
+      "id": "a-few-good-men",
+      "title": "A Few Good Men",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "volcano": {
+      "id": "volcano",
+      "title": "Volcano",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-core": {
+      "id": "the-core",
+      "title": "The Core",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-sting-1973": {
+      "id": "the-sting-1973",
+      "title": "The Sting",
+      "year": 1973,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "the-guard-2011": {
+      "id": "the-guard-2011",
+      "title": "The Guard",
+      "year": 2011,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "three-billboards-outside-ebbing-missouri-2017": {
+      "id": "three-billboards-outside-ebbing-missouri-2017",
+      "title": "Three Billboards Outside Ebbing, Missouri",
+      "year": 2017,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "game-night": {
+      "id": "game-night",
+      "title": "Game Night",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "stardust": {
+      "id": "stardust",
+      "title": "Stardust",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": null,
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "paterson-2016": {
+      "id": "paterson-2016",
+      "title": "Paterson",
+      "year": 2016,
+      "runtime_min": 118,
+      "director": "Jim Jarmusch",
+      "writers": [],
+      "cast": [
+        "Adam Driver"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "emotional_craft"
+      ],
+      "hook": "a bus driver writes poems on his lunch break. that is the whole plot.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "frances-ha-2012": {
+      "id": "frances-ha-2012",
+      "title": "Frances Ha",
+      "year": 2012,
+      "runtime_min": 86,
+      "director": "Noah Baumbach",
+      "writers": [],
+      "cast": [
+        "Adam Driver"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "emotional_craft"
+      ],
+      "hook": "black and white new york, a dancer who is not making it, and it stays funny.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "marriage-story-2019": {
+      "id": "marriage-story-2019",
+      "title": "Marriage Story",
+      "year": 2019,
+      "runtime_min": 137,
+      "director": "Noah Baumbach",
+      "writers": [],
+      "cast": [
+        "Adam Driver"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "a divorce written so both sides are right. driver sings once.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "out-of-sight-1998": {
+      "id": "out-of-sight-1998",
+      "title": "Out of Sight",
+      "year": 1998,
+      "runtime_min": 123,
+      "director": "Steven Soderbergh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist",
+        "smart_dry",
+        "ensemble"
+      ],
+      "hook": "the elmore leonard one. a bank robber and a marshal, stuck in a car boot.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-limey-1999": {
+      "id": "the-limey-1999",
+      "title": "The Limey",
+      "year": 1999,
+      "runtime_min": 89,
+      "director": "Steven Soderbergh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": "terence stamp walks into los angeles to ask who killed his daughter. cut like a memory.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "no-sudden-move-2021": {
+      "id": "no-sudden-move-2021",
+      "title": "No Sudden Move",
+      "year": 2021,
+      "runtime_min": 115,
+      "director": "Steven Soderbergh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist",
+        "ensemble",
+        "smart_dry"
+      ],
+      "hook": "1954 detroit, a simple job, everyone lying. the cast is deep.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "kimi-2022": {
+      "id": "kimi-2022",
+      "title": "Kimi",
+      "year": 2022,
+      "runtime_min": 89,
+      "director": "Steven Soderbergh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": "ninety minutes. a shut-in hears a crime through a smart speaker.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "before-sunset-2004": {
+      "id": "before-sunset-2004",
+      "title": "Before Sunset",
+      "year": 2004,
+      "runtime_min": 80,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "hangout",
+        "sequel"
+      ],
+      "hook": "nine years after before sunrise, one walk through paris, real time.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "before-midnight-2013": {
+      "id": "before-midnight-2013",
+      "title": "Before Midnight",
+      "year": 2013,
+      "runtime_min": 109,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "sequel"
+      ],
+      "hook": "the third one, and the hardest. greece, and one long argument.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "boyhood-2014": {
+      "id": "boyhood-2014",
+      "title": "Boyhood",
+      "year": 2014,
+      "runtime_min": 165,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "shot over twelve years with the same boy. long night, big payoff.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "bernie-2011": {
+      "id": "bernie-2011",
+      "title": "Bernie",
+      "year": 2011,
+      "runtime_min": 99,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": "a true small-town murder told half as a documentary. jack black, playing it straight.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "school-of-rock-2003": {
+      "id": "school-of-rock-2003",
+      "title": "School of Rock",
+      "year": 2003,
+      "runtime_min": 109,
+      "director": "Richard Linklater",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "comfort",
+        "hangout"
+      ],
+      "hook": "the linklater one nobody credits to linklater.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-banshees-of-inisherin-2022": {
+      "id": "the-banshees-of-inisherin-2022",
+      "title": "The Banshees of Inisherin",
+      "year": 2022,
+      "runtime_min": 114,
+      "director": "Martin McDonagh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "emotional_craft"
+      ],
+      "hook": "in bruges pair, back on an island, one of them stops speaking to the other.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "calvary-2014": {
+      "id": "calvary-2014",
+      "title": "Calvary",
+      "year": 2014,
+      "runtime_min": 102,
+      "director": "John Michael McDonagh",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "emotional_craft"
+      ],
+      "hook": "brendan gleeson as a good priest given one week to live. funnier than it sounds.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "in-the-loop-2009": {
+      "id": "in-the-loop-2009",
+      "title": "In the Loop",
+      "year": 2009,
+      "runtime_min": 106,
+      "director": "Armando Iannucci",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "farce",
+        "ensemble"
+      ],
+      "hook": "the death of stalin writer, aimed at the iraq war. the swearing is the craft.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "monty-python-and-the-holy-grail-1975": {
+      "id": "monty-python-and-the-holy-grail-1975",
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975,
+      "runtime_min": 91,
+      "director": "Terry Gilliam, Terry Jones",
+      "writers": [],
+      "cast": [
+        "John Cleese"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "comfort"
+      ],
+      "hook": "the cleese bench at full strength. ninety-one minutes.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "life-of-brian-1979": {
+      "id": "life-of-brian-1979",
+      "title": "Life of Brian",
+      "year": 1979,
+      "runtime_min": 94,
+      "director": "Terry Jones",
+      "writers": [],
+      "cast": [
+        "John Cleese"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": "the tighter python film. one story, held all the way through.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "withnail-and-i-1987": {
+      "id": "withnail-and-i-1987",
+      "title": "Withnail and I",
+      "year": 1987,
+      "runtime_min": 107,
+      "director": "Bruce Robinson",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "smart_dry"
+      ],
+      "hook": "two out-of-work actors go to the country by mistake. the lines get quoted for life.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "kind-hearts-and-coronets-1949": {
+      "id": "kind-hearts-and-coronets-1949",
+      "title": "Kind Hearts and Coronets",
+      "year": 1949,
+      "runtime_min": 106,
+      "director": "Robert Hamer",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": "alec guinness plays eight relatives, all being murdered by the same man.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "four-lions-2010": {
+      "id": "four-lions-2010",
+      "title": "Four Lions",
+      "year": 2010,
+      "runtime_min": 97,
+      "director": "Chris Morris",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": "four incompetent men plan a bombing. the joke is the incompetence, never the target.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "submarine-2010": {
+      "id": "submarine-2010",
+      "title": "Submarine",
+      "year": 2010,
+      "runtime_min": 97,
+      "director": "Richard Ayoade",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "emotional_craft"
+      ],
+      "hook": "a welsh teenager narrating his own life badly. ayoade directing.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "attack-the-block-2011": {
+      "id": "attack-the-block-2011",
+      "title": "Attack the Block",
+      "year": 2011,
+      "runtime_min": 88,
+      "director": "Joe Cornish",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "smart_dry"
+      ],
+      "hook": "a south london estate against an alien invasion. eighty-eight minutes, no fat.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "paddington-2-2017": {
+      "id": "paddington-2-2017",
+      "title": "Paddington 2",
+      "year": 2017,
+      "runtime_min": 103,
+      "director": "Paul King",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "comfort",
+        "farce",
+        "sequel"
+      ],
+      "hook": "the prison bakery sequence alone. hugh grant is the villain.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "do-the-right-thing-1989": {
+      "id": "do-the-right-thing-1989",
+      "title": "Do the Right Thing",
+      "year": 1989,
+      "runtime_min": 120,
+      "director": "Spike Lee",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "ensemble",
+        "emotional_craft"
+      ],
+      "hook": "one block, one hot day. it is a hangout film until it is not.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "25th-hour-2002": {
+      "id": "25th-hour-2002",
+      "title": "25th Hour",
+      "year": 2002,
+      "runtime_min": 135,
+      "director": "Spike Lee",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "a dealer has one day left before prison. edward norton, post-9/11 new york.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "malcolm-x-1992": {
+      "id": "malcolm-x-1992",
+      "title": "Malcolm X",
+      "year": 1992,
+      "runtime_min": 202,
+      "director": "Spike Lee",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "washington carries three hours and twenty. a cinema-scale film on a tv night.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "jaws-1975": {
+      "id": "jaws-1975",
+      "title": "Jaws",
+      "year": 1975,
+      "runtime_min": 124,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "ensemble"
+      ],
+      "hook": "the second half is three men on a boat, which is the good half.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "close-encounters-of-the-third-kind-1977": {
+      "id": "close-encounters-of-the-third-kind-1977",
+      "title": "Close Encounters of the Third Kind",
+      "year": 1977,
+      "runtime_min": 135,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": "the arrival ancestor. wonder played straight, no threat.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "munich-2005": {
+      "id": "munich-2005",
+      "title": "Munich",
+      "year": 2005,
+      "runtime_min": 164,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "the coldest film he made, and it argues with itself the whole way.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-fabelmans-2022": {
+      "id": "the-fabelmans-2022",
+      "title": "The Fabelmans",
+      "year": 2022,
+      "runtime_min": 151,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "spielberg on his own family, and on why he started filming things.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "duel-1971": {
+      "id": "duel-1971",
+      "title": "Duel",
+      "year": 1971,
+      "runtime_min": 90,
+      "director": "Steven Spielberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [],
+      "hook": "his first. a man, a car, a truck that will not stop. ninety minutes.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "scott-pilgrim-vs-the-world-2010": {
+      "id": "scott-pilgrim-vs-the-world-2010",
+      "title": "Scott Pilgrim vs. the World",
+      "year": 2010,
+      "runtime_min": 112,
+      "director": "Edgar Wright",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "farce"
+      ],
+      "hook": "every cut is a joke. built like a game, paced like one too.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-sparks-brothers-2021": {
+      "id": "the-sparks-brothers-2021",
+      "title": "The Sparks Brothers",
+      "year": 2021,
+      "runtime_min": 140,
+      "director": "Edgar Wright",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout"
+      ],
+      "hook": "wright on two brothers who made fifty years of records nobody bought.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "boy-2010": {
+      "id": "boy-2010",
+      "title": "Boy",
+      "year": 2010,
+      "runtime_min": 87,
+      "director": "Taika Waititi",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "hangout"
+      ],
+      "hook": "before wilderpeople. a kid in 1984 new zealand meets his useless father.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "jojo-rabbit-2019": {
+      "id": "jojo-rabbit-2019",
+      "title": "Jojo Rabbit",
+      "year": 2019,
+      "runtime_min": 108,
+      "director": "Taika Waititi",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "emotional_craft"
+      ],
+      "hook": "waititi plays imaginary hitler. it turns serious and earns it.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "inside-llewyn-davis-2013": {
+      "id": "inside-llewyn-davis-2013",
+      "title": "Inside Llewyn Davis",
+      "year": 2013,
+      "runtime_min": 104,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "hangout"
+      ],
+      "hook": "a folk singer, one bad week, a cat. the songs are performed live.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "miller-s-crossing-1990": {
+      "id": "miller-s-crossing-1990",
+      "title": "Miller's Crossing",
+      "year": 1990,
+      "runtime_min": 115,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "ensemble"
+      ],
+      "hook": "gangster film where the dialogue is the plot. every line is doing work.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "raising-arizona-1987": {
+      "id": "raising-arizona-1987",
+      "title": "Raising Arizona",
+      "year": 1987,
+      "runtime_min": 94,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce"
+      ],
+      "hook": "the coens at cartoon speed. nicolas cage steals a baby.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "o-brother-where-art-thou-2000": {
+      "id": "o-brother-where-art-thou-2000",
+      "title": "O Brother, Where Art Thou?",
+      "year": 2000,
+      "runtime_min": 107,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "farce",
+        "ensemble"
+      ],
+      "hook": "three convicts, the odyssey, and a soundtrack that outsold the film.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "true-grit-2010": {
+      "id": "true-grit-2010",
+      "title": "True Grit",
+      "year": 2010,
+      "runtime_min": 110,
+      "director": "Joel Coen, Ethan Coen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "ensemble"
+      ],
+      "hook": "a fourteen-year-old hires a drunk marshal. the speech rhythm is the point.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "children-of-men-2006": {
+      "id": "children-of-men-2006",
+      "title": "Children of Men",
+      "year": 2006,
+      "runtime_min": 109,
+      "director": "Alfonso Cuaron",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": "two long takes people still argue about. hope written as the hardest thing.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "gattaca-1997": {
+      "id": "gattaca-1997",
+      "title": "Gattaca",
+      "year": 1997,
+      "runtime_min": 106,
+      "director": "Andrew Niccol",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "emotional_craft"
+      ],
+      "hook": "quiet, small, one idea followed all the way down.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "moon-2009": {
+      "id": "moon-2009",
+      "title": "Moon",
+      "year": 2009,
+      "runtime_min": 97,
+      "director": "Duncan Jones",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "emotional_craft"
+      ],
+      "hook": "the source code director, first film, one actor, one station.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "ex-machina-2014": {
+      "id": "ex-machina-2014",
+      "title": "Ex Machina",
+      "year": 2014,
+      "runtime_min": 108,
+      "director": "Alex Garland",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "smart_dry"
+      ],
+      "hook": "three people in a house. the dance scene is the whole film in one shot.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "annihilation-2018": {
+      "id": "annihilation-2018",
+      "title": "Annihilation",
+      "year": 2018,
+      "runtime_min": 115,
+      "director": "Alex Garland",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": "the last twenty minutes are the reason. wants a good screen.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "contact-1997": {
+      "id": "contact-1997",
+      "title": "Contact",
+      "year": 1997,
+      "runtime_min": 150,
+      "director": "Robert Zemeckis",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "emotional_craft"
+      ],
+      "hook": "the other arrival ancestor. a scientist waits her whole life for one signal.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "district-9-2009": {
+      "id": "district-9-2009",
+      "title": "District 9",
+      "year": 2009,
+      "runtime_min": 112,
+      "director": "Neill Blomkamp",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": "johannesburg, aliens as refugees, shot like news footage.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "2001-a-space-odyssey-1968": {
+      "id": "2001-a-space-odyssey-1968",
+      "title": "2001: A Space Odyssey",
+      "year": 1968,
+      "runtime_min": 149,
+      "director": "Stanley Kubrick",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": "the one every other big sci-fi is answering. not a laptop film.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "coherence-2013": {
+      "id": "coherence-2013",
+      "title": "Coherence",
+      "year": 2013,
+      "runtime_min": 89,
+      "director": "James Ward Byrkit",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "smart_dry"
+      ],
+      "hook": "a dinner party and a comet. shot in a house for nothing.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "primer-2004": {
+      "id": "primer-2004",
+      "title": "Primer",
+      "year": 2004,
+      "runtime_min": 77,
+      "director": "Shane Carruth",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi",
+        "smart_dry"
+      ],
+      "hook": "seventy-seven minutes and you will need the second watch. made for $7,000.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "princess-mononoke-1997": {
+      "id": "princess-mononoke-1997",
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "runtime_min": 134,
+      "director": "Hayao Miyazaki",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "spectacle"
+      ],
+      "hook": "the angry miyazaki. nobody in it is fully right.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "my-neighbor-totoro-1988": {
+      "id": "my-neighbor-totoro-1988",
+      "title": "My Neighbor Totoro",
+      "year": 1988,
+      "runtime_min": 86,
+      "director": "Hayao Miyazaki",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "comfort"
+      ],
+      "hook": "eighty-six minutes with no villain at all.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-boy-and-the-heron-2023": {
+      "id": "the-boy-and-the-heron-2023",
+      "title": "The Boy and the Heron",
+      "year": 2023,
+      "runtime_min": 124,
+      "director": "Hayao Miyazaki",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": "his last one, and the strangest. wartime japan, then not.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-iron-giant-1999": {
+      "id": "the-iron-giant-1999",
+      "title": "The Iron Giant",
+      "year": 1999,
+      "runtime_min": 86,
+      "director": "Brad Bird",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": "the ratatouille director before pixar. the ending lands hard.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "wolfwalkers-2020": {
+      "id": "wolfwalkers-2020",
+      "title": "Wolfwalkers",
+      "year": 2020,
+      "runtime_min": 103,
+      "director": "Tomm Moore, Ross Stewart",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": "irish hand-drawn. the line work changes when the wolves see.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "kubo-and-the-two-strings-2016": {
+      "id": "kubo-and-the-two-strings-2016",
+      "title": "Kubo and the Two Strings",
+      "year": 2016,
+      "runtime_min": 101,
+      "director": "Travis Knight",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "spectacle"
+      ],
+      "hook": "stop motion at a scale that should not be possible.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "paprika-2006": {
+      "id": "paprika-2006",
+      "title": "Paprika",
+      "year": 2006,
+      "runtime_min": 90,
+      "director": "Satoshi Kon",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "big_scifi"
+      ],
+      "hook": "inception, four years earlier, and looser.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "robot-dreams-2023": {
+      "id": "robot-dreams-2023",
+      "title": "Robot Dreams",
+      "year": 2023,
+      "runtime_min": 102,
+      "director": "Pablo Berger",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": "no dialogue at all. a dog and a robot in 1980s new york.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "ernest-celestine-2012": {
+      "id": "ernest-celestine-2012",
+      "title": "Ernest & Celestine",
+      "year": 2012,
+      "runtime_min": 79,
+      "director": "Stephane Aubier, Vincent Patar, Benjamin Renner",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "comfort"
+      ],
+      "hook": "watercolour, seventy-nine minutes, a bear and a mouse.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-tale-of-the-princess-kaguya-2013": {
+      "id": "the-tale-of-the-princess-kaguya-2013",
+      "title": "The Tale of the Princess Kaguya",
+      "year": 2013,
+      "runtime_min": 137,
+      "director": "Isao Takahata",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "elite_animation",
+        "emotional_craft"
+      ],
+      "hook": "ghibli drawn in charcoal and brush. slow, then devastating.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "almost-famous-2000": {
+      "id": "almost-famous-2000",
+      "title": "Almost Famous",
+      "year": 2000,
+      "runtime_min": 122,
+      "director": "Cameron Crowe",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "emotional_craft"
+      ],
+      "hook": "a fifteen-year-old on tour with a band. the bus singalong.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "american-graffiti-1973": {
+      "id": "american-graffiti-1973",
+      "title": "American Graffiti",
+      "year": 1973,
+      "runtime_min": 110,
+      "director": "George Lucas",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout"
+      ],
+      "hook": "the film dazed and confused is answering. one night, cars, radio.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "y-tu-mama-tambien-2001": {
+      "id": "y-tu-mama-tambien-2001",
+      "title": "Y tu mama tambien",
+      "year": 2001,
+      "runtime_min": 106,
+      "director": "Alfonso Cuaron",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "emotional_craft"
+      ],
+      "hook": "a road trip that keeps stopping to tell you what happens to everyone later.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "booksmart-2019": {
+      "id": "booksmart-2019",
+      "title": "Booksmart",
+      "year": 2019,
+      "runtime_min": 102,
+      "director": "Olivia Wilde",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "farce"
+      ],
+      "hook": "superbad, with the friendship taken seriously.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "swingers-1996": {
+      "id": "swingers-1996",
+      "title": "Swingers",
+      "year": 1996,
+      "runtime_min": 96,
+      "director": "Doug Liman",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "smart_dry"
+      ],
+      "hook": "the edge of tomorrow director, first film, no budget. answering machine scene.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "sing-street-2016": {
+      "id": "sing-street-2016",
+      "title": "Sing Street",
+      "year": 2016,
+      "runtime_min": 106,
+      "director": "John Carney",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "comfort"
+      ],
+      "hook": "dublin 1985, a boy starts a band to impress a girl. the songs are good.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "once-2007": {
+      "id": "once-2007",
+      "title": "Once",
+      "year": 2007,
+      "runtime_min": 86,
+      "director": "John Carney",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "two musicians, one week, no romance plot machinery. eighty-six minutes.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "eternal-sunshine-of-the-spotless-mind-2004": {
+      "id": "eternal-sunshine-of-the-spotless-mind-2004",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "year": 2004,
+      "runtime_min": 108,
+      "director": "Michel Gondry",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "big_scifi"
+      ],
+      "hook": "the memory-erasing one, built practically, not with effects.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "lost-in-translation-2003": {
+      "id": "lost-in-translation-2003",
+      "title": "Lost in Translation",
+      "year": 2003,
+      "runtime_min": 102,
+      "director": "Sofia Coppola",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "hangout"
+      ],
+      "hook": "two people awake in a tokyo hotel. almost nothing happens.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "aftersun-2022": {
+      "id": "aftersun-2022",
+      "title": "Aftersun",
+      "year": 2022,
+      "runtime_min": 102,
+      "director": "Charlotte Wells",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "a holiday video, remembered by the daughter. it works on you afterwards.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "past-lives-2023": {
+      "id": "past-lives-2023",
+      "title": "Past Lives",
+      "year": 2023,
+      "runtime_min": 105,
+      "director": "Celine Song",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "before sunrise, stretched over twenty-four years and two countries.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-farewell-2019": {
+      "id": "the-farewell-2019",
+      "title": "The Farewell",
+      "year": 2019,
+      "runtime_min": 100,
+      "director": "Lulu Wang",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "a family hides a diagnosis from the grandmother. funny, then not.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "perfect-days-2023": {
+      "id": "perfect-days-2023",
+      "title": "Perfect Days",
+      "year": 2023,
+      "runtime_min": 124,
+      "director": "Wim Wenders",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "hangout"
+      ],
+      "hook": "a tokyo toilet cleaner, the same routine daily, and it holds you.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "hell-or-high-water-2016": {
+      "id": "hell-or-high-water-2016",
+      "title": "Hell or High Water",
+      "year": 2016,
+      "runtime_min": 102,
+      "director": "David Mackenzie",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "ensemble"
+      ],
+      "hook": "two brothers rob the bank that is taking their land. warm, for a crime film.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "memories-of-murder-2003": {
+      "id": "memories-of-murder-2003",
+      "title": "Memories of Murder",
+      "year": 2003,
+      "runtime_min": 132,
+      "director": "Bong Joon-ho",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "grim_no_warmth"
+      ],
+      "hook": "the parasite director on a real unsolved case. the last shot.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-handmaiden-2016": {
+      "id": "the-handmaiden-2016",
+      "title": "The Handmaiden",
+      "year": 2016,
+      "runtime_min": 145,
+      "director": "Park Chan-wook",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist",
+        "spectacle"
+      ],
+      "hook": "a con told three times, each time it changes. built like a watch.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "drive-my-car-2021": {
+      "id": "drive-my-car-2021",
+      "title": "Drive My Car",
+      "year": 2021,
+      "runtime_min": 179,
+      "director": "Ryusuke Hamaguchi",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "three hours, mostly two people in a car. the opening credits arrive at minute forty.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "shoplifters-2018": {
+      "id": "shoplifters-2018",
+      "title": "Shoplifters",
+      "year": 2018,
+      "runtime_min": 121,
+      "director": "Hirokazu Kore-eda",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "ensemble"
+      ],
+      "hook": "a made-up family that works better than a real one, until it is tested.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "city-of-god-2002": {
+      "id": "city-of-god-2002",
+      "title": "City of God",
+      "year": 2002,
+      "runtime_min": 130,
+      "director": "Fernando Meirelles, Katia Lund",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "spectacle"
+      ],
+      "hook": "rio, told through a boy with a camera. the pace never drops.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "amelie-2001": {
+      "id": "amelie-2001",
+      "title": "Amelie",
+      "year": 2001,
+      "runtime_min": 122,
+      "director": "Jean-Pierre Jeunet",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "comfort",
+        "emotional_craft"
+      ],
+      "hook": "paris as a toy box. a woman fixes strangers instead of her own life.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "tampopo-1985": {
+      "id": "tampopo-1985",
+      "title": "Tampopo",
+      "year": 1985,
+      "runtime_min": 114,
+      "director": "Juzo Itami",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "hangout",
+        "comfort"
+      ],
+      "hook": "a ramen western. a serious plot interrupted by food sketches.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "rrr-2022": {
+      "id": "rrr-2022",
+      "title": "RRR",
+      "year": 2022,
+      "runtime_min": 187,
+      "director": "S. S. Rajamouli",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "spectacle",
+        "ensemble"
+      ],
+      "hook": "three hours, no restraint anywhere. wants the biggest screen you have.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "kumbalangi-nights-2019": {
+      "id": "kumbalangi-nights-2019",
+      "title": "Kumbalangi Nights",
+      "year": 2019,
+      "runtime_min": 135,
+      "director": "Madhu C. Narayanan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "emotional_craft"
+      ],
+      "hook": "four brothers in a kerala backwater house. the villain is a respectable man.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "jaane-bhi-do-yaaro-1983": {
+      "id": "jaane-bhi-do-yaaro-1983",
+      "title": "Jaane Bhi Do Yaaro",
+      "year": 1983,
+      "runtime_min": null,
+      "director": "Kundan Shah",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry",
+        "ensemble"
+      ],
+      "hook": "two photographers against bombay corruption. the mahabharata scene is legend.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "masaan-2015": {
+      "id": "masaan-2015",
+      "title": "Masaan",
+      "year": 2015,
+      "runtime_min": 109,
+      "director": "Neeraj Ghaywan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft"
+      ],
+      "hook": "two stories on the varanasi ghats. quiet, and it does not console you.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "super-deluxe-2019": {
+      "id": "super-deluxe-2019",
+      "title": "Super Deluxe",
+      "year": 2019,
+      "runtime_min": null,
+      "director": "Thiagarajan Kumararaja",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "meta_story_first"
+      ],
+      "hook": "four tamil stories that should not connect, and then do.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "some-like-it-hot-1959": {
+      "id": "some-like-it-hot-1959",
+      "title": "Some Like It Hot",
+      "year": 1959,
+      "runtime_min": 121,
+      "director": "Billy Wilder",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "ensemble"
+      ],
+      "hook": "the farce timing everything since is measured against.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-apartment-1960": {
+      "id": "the-apartment-1960",
+      "title": "The Apartment",
+      "year": 1960,
+      "runtime_min": 125,
+      "director": "Billy Wilder",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "emotional_craft",
+        "smart_dry"
+      ],
+      "hook": "a man lends his flat to his bosses. it turns into the saddest comedy on the list.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "north-by-northwest-1959": {
+      "id": "north-by-northwest-1959",
+      "title": "North by Northwest",
+      "year": 1959,
+      "runtime_min": 136,
+      "director": "Alfred Hitchcock",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "spectacle"
+      ],
+      "hook": "the wrong-man chase every chase film copies. cary grant never sweats.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "rear-window-1954": {
+      "id": "rear-window-1954",
+      "title": "Rear Window",
+      "year": 1954,
+      "runtime_min": 112,
+      "director": "Alfred Hitchcock",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": "one room, one window. the whole film is watching.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "12-angry-men-1957": {
+      "id": "12-angry-men-1957",
+      "title": "12 Angry Men",
+      "year": 1957,
+      "runtime_min": 96,
+      "director": "Sidney Lumet",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "smart_dry"
+      ],
+      "hook": "twelve men, one room, ninety-six minutes. no scene wasted.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "his-girl-friday-1940": {
+      "id": "his-girl-friday-1940",
+      "title": "His Girl Friday",
+      "year": 1940,
+      "runtime_min": 92,
+      "director": "Howard Hawks",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "farce",
+        "smart_dry"
+      ],
+      "hook": "the fastest dialogue ever filmed. subtitles are not cheating.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-third-man-1949": {
+      "id": "the-third-man-1949",
+      "title": "The Third Man",
+      "year": 1949,
+      "runtime_min": 104,
+      "director": "Carol Reed",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": "post-war vienna, a zither score, and orson welles arriving late.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "seven-samurai-1954": {
+      "id": "seven-samurai-1954",
+      "title": "Seven Samurai",
+      "year": 1954,
+      "runtime_min": 207,
+      "director": "Akira Kurosawa",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "spectacle"
+      ],
+      "hook": "three and a half hours, and the source of every team-assembly scene since.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "chinatown-1974": {
+      "id": "chinatown-1974",
+      "title": "Chinatown",
+      "year": 1974,
+      "runtime_min": 130,
+      "director": "Roman Polanski",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "grim_no_warmth"
+      ],
+      "hook": "the screenplay people teach from. the ending is the reason.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-conversation-1974": {
+      "id": "the-conversation-1974",
+      "title": "The Conversation",
+      "year": 1974,
+      "runtime_min": 113,
+      "director": "Francis Ford Coppola",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": "a surveillance man hears one sentence and cannot let it go.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "dog-day-afternoon-1975": {
+      "id": "dog-day-afternoon-1975",
+      "title": "Dog Day Afternoon",
+      "year": 1975,
+      "runtime_min": 125,
+      "director": "Sidney Lumet",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "heist"
+      ],
+      "hook": "a real bank robbery that went wrong in public, all afternoon.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "all-the-president-s-men-1976": {
+      "id": "all-the-president-s-men-1976",
+      "title": "All the President's Men",
+      "year": 1976,
+      "runtime_min": 138,
+      "director": "Alan J. Pakula",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry",
+        "ensemble"
+      ],
+      "hook": "two reporters on the phone for two hours, and it is tense throughout.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "network-1976": {
+      "id": "network-1976",
+      "title": "Network",
+      "year": 1976,
+      "runtime_min": 121,
+      "director": "Sidney Lumet",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "smart_dry"
+      ],
+      "hook": "a 1976 film about television that reads as a 2026 film about feeds.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "butch-cassidy-and-the-sundance-kid-1969": {
+      "id": "butch-cassidy-and-the-sundance-kid-1969",
+      "title": "Butch Cassidy and the Sundance Kid",
+      "year": 1969,
+      "runtime_min": 110,
+      "director": "George Roy Hill",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "hangout",
+        "ensemble",
+        "comfort"
+      ],
+      "hook": "the sting director, same pair, looser. mostly two men talking while running.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "cool-hand-luke-1967": {
+      "id": "cool-hand-luke-1967",
+      "title": "Cool Hand Luke",
+      "year": 1967,
+      "runtime_min": 127,
+      "director": "Stuart Rosenberg",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble"
+      ],
+      "hook": "newman refusing to break, for two hours, on a chain gang.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-great-escape-1963": {
+      "id": "the-great-escape-1963",
+      "title": "The Great Escape",
+      "year": 1963,
+      "runtime_min": 172,
+      "director": "John Sturges",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "ensemble",
+        "heist",
+        "comfort"
+      ],
+      "hook": "a tunnel, a cast of thirty, and the whistled theme.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "singin-in-the-rain-1952": {
+      "id": "singin-in-the-rain-1952",
+      "title": "Singin' in the Rain",
+      "year": 1952,
+      "runtime_min": 103,
+      "director": "Gene Kelly, Stanley Donen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "comfort",
+        "emotional_craft"
+      ],
+      "hook": "a musical about films breaking when sound arrived. and it is funny.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "rififi-1955": {
+      "id": "rififi-1955",
+      "title": "Rififi",
+      "year": 1955,
+      "runtime_min": 118,
+      "director": "Jules Dassin",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist"
+      ],
+      "hook": "the heist itself runs half an hour with no words and no music.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "widows-2018": {
+      "id": "widows-2018",
+      "title": "Widows",
+      "year": 2018,
+      "runtime_min": 129,
+      "director": "Steve McQueen",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "heist",
+        "ensemble"
+      ],
+      "hook": "the widows finish the job that killed their husbands. chicago politics underneath.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "pacific-rim-2013": {
+      "id": "pacific-rim-2013",
+      "title": "Pacific Rim",
+      "year": 2013,
+      "runtime_min": 131,
+      "director": "Guillermo del Toro",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "giant robots punch giant monsters, and del toro plays it completely straight.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "godzilla-2014": {
+      "id": "godzilla-2014",
+      "title": "Godzilla",
+      "year": 2014,
+      "runtime_min": 123,
+      "director": "Gareth Edwards",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "holds the monster back for an hour. the halo jump shot is the one people remember.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "godzilla-minus-one-2023": {
+      "id": "godzilla-minus-one-2023",
+      "title": "Godzilla Minus One",
+      "year": 2023,
+      "runtime_min": 125,
+      "director": "Takashi Yamazaki",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle",
+        "emotional_craft"
+      ],
+      "hook": "post-war japan, and the human story is the good half. made for very little money.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "transformers-2007": {
+      "id": "transformers-2007",
+      "title": "Transformers",
+      "year": 2007,
+      "runtime_min": 144,
+      "director": "Michael Bay",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle",
+        "action_no_feeling"
+      ],
+      "hook": "the first one, before the sequels lost the plot. bay at full volume.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "fast-five-2011": {
+      "id": "fast-five-2011",
+      "title": "Fast Five",
+      "year": 2011,
+      "runtime_min": 130,
+      "director": "Justin Lin",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle",
+        "ensemble",
+        "heist",
+        "sequel"
+      ],
+      "hook": "the one where the series became a heist franchise. a bank vault dragged through rio.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "predator-1987": {
+      "id": "predator-1987",
+      "title": "Predator",
+      "year": 1987,
+      "runtime_min": 107,
+      "director": "John McTiernan",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "the die hard director, a jungle, and a squad that gets picked off one at a time.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "aliens-1986": {
+      "id": "aliens-1986",
+      "title": "Aliens",
+      "year": 1986,
+      "runtime_min": 137,
+      "director": "James Cameron",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle",
+        "ensemble"
+      ],
+      "hook": "cameron turns a horror film into a war film. the marines are the cast.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "terminator-2-judgment-day-1991": {
+      "id": "terminator-2-judgment-day-1991",
+      "title": "Terminator 2: Judgment Day",
+      "year": 1991,
+      "runtime_min": 137,
+      "director": "James Cameron",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle",
+        "big_scifi",
+        "sequel"
+      ],
+      "hook": "the sequel that beat the original. practical effects that still hold up.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "robocop-1987": {
+      "id": "robocop-1987",
+      "title": "RoboCop",
+      "year": 1987,
+      "runtime_min": 102,
+      "director": "Paul Verhoeven",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "big_scifi",
+        "meta_story_first"
+      ],
+      "hook": "a satire wearing an action film. the adverts between scenes are the joke.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "starship-troopers-1997": {
+      "id": "starship-troopers-1997",
+      "title": "Starship Troopers",
+      "year": 1997,
+      "runtime_min": 129,
+      "director": "Paul Verhoeven",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle",
+        "meta_story_first"
+      ],
+      "hook": "the same trick again, and half the audience still misses it.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-fifth-element-1997": {
+      "id": "the-fifth-element-1997",
+      "title": "The Fifth Element",
+      "year": 1997,
+      "runtime_min": 126,
+      "director": "Luc Besson",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "big_scifi",
+        "spectacle"
+      ],
+      "hook": "nothing else looks like it. gaultier did the costumes.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "point-break-1991": {
+      "id": "point-break-1991",
+      "title": "Point Break",
+      "year": 1991,
+      "runtime_min": 122,
+      "director": "Kathryn Bigelow",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "hangout"
+      ],
+      "hook": "surfing bank robbers. keanu shoots into the air out of feelings.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-rock-1996": {
+      "id": "the-rock-1996",
+      "title": "The Rock",
+      "year": 1996,
+      "runtime_min": 136,
+      "director": "Michael Bay",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "connery and cage on alcatraz. the one bay film that is actually tight.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "face-off-1997": {
+      "id": "face-off-1997",
+      "title": "Face/Off",
+      "year": 1997,
+      "runtime_min": 138,
+      "director": "John Woo",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "travolta and cage swap faces and then each play the other. absurd on purpose.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "speed-1994": {
+      "id": "speed-1994",
+      "title": "Speed",
+      "year": 1994,
+      "runtime_min": 116,
+      "director": "Jan de Bont",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "one idea, executed for two hours without cheating.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "lethal-weapon-1987": {
+      "id": "lethal-weapon-1987",
+      "title": "Lethal Weapon",
+      "year": 1987,
+      "runtime_min": 110,
+      "director": "Richard Donner",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "ensemble"
+      ],
+      "hook": "the buddy cop template. shane black wrote it at twenty-two.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "dredd-2012": {
+      "id": "dredd-2012",
+      "title": "Dredd",
+      "year": 2012,
+      "runtime_min": 95,
+      "director": "Pete Travis",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "one tower block, ninety-five minutes, no jokes about the helmet.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "the-raid-2011": {
+      "id": "the-raid-2011",
+      "title": "The Raid",
+      "year": 2011,
+      "runtime_min": 101,
+      "director": "Gareth Evans",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle",
+        "action_no_feeling"
+      ],
+      "hook": "the fights are the plot. indonesian, and relentless.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "john-wick-2014": {
+      "id": "john-wick-2014",
+      "title": "John Wick",
+      "year": 2014,
+      "runtime_min": 101,
+      "director": "Chad Stahelski",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "spectacle"
+      ],
+      "hook": "stuntmen directing. the world-building is done in throwaway lines.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "kingsman-the-secret-service-2014": {
+      "id": "kingsman-the-secret-service-2014",
+      "title": "Kingsman: The Secret Service",
+      "year": 2014,
+      "runtime_min": 129,
+      "director": "Matthew Vaughn",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "farce",
+        "spectacle"
+      ],
+      "hook": "a spy farce with one long take in a church that people argue about.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "21-jump-street-2012": {
+      "id": "21-jump-street-2012",
+      "title": "21 Jump Street",
+      "year": 2012,
+      "runtime_min": 109,
+      "director": "Phil Lord, Christopher Miller",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "farce",
+        "broad_comedy"
+      ],
+      "hook": "the spider-verse writers, doing a reboot joke as an actual reboot.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "tropic-thunder-2008": {
+      "id": "tropic-thunder-2008",
+      "title": "Tropic Thunder",
+      "year": 2008,
+      "runtime_min": 107,
+      "director": "Ben Stiller",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "farce",
+        "ensemble",
+        "meta_story_first"
+      ],
+      "hook": "actors making a war film get dropped into a real one. cruise is unrecognisable.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "ronin-1998": {
+      "id": "ronin-1998",
+      "title": "Ronin",
+      "year": 1998,
+      "runtime_min": 121,
+      "director": "John Frankenheimer",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "heist",
+        "ensemble"
+      ],
+      "hook": "the car chases are real cars. nobody trusts anybody.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "master-and-commander-the-far-side-of-the-world-2003": {
+      "id": "master-and-commander-the-far-side-of-the-world-2003",
+      "title": "Master and Commander: The Far Side of the World",
+      "year": 2003,
+      "runtime_min": 138,
+      "director": "Peter Weir",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "ensemble",
+        "spectacle"
+      ],
+      "hook": "a ship, a crew, and a captain. the friendship is the point.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "warrior-2011": {
+      "id": "warrior-2011",
+      "title": "Warrior",
+      "year": 2011,
+      "runtime_min": 140,
+      "director": "Gavin O'Connor",
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "emotional_craft"
+      ],
+      "hook": "two brothers end up in the same cage fighting tournament. it earns the ending.",
+      "in_pool": true,
+      "metadata_source": "hand"
+    },
+    "top-gear-botswana-special": {
+      "id": "top-gear-botswana-special",
+      "title": "Top Gear Botswana Special",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "hangout",
+        "comfort",
+        "boys"
+      ],
+      "hook": "three friends buy cheap cars, cross botswana, and cannot give them up at the end.",
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "top-gear-vietnam-special": {
+      "id": "top-gear-vietnam-special",
+      "title": "Top Gear Vietnam Special",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "hangout",
+        "comfort",
+        "boys"
+      ],
+      "hook": "the length of vietnam on motorbikes nobody wanted to ride.",
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "top-gear-bolivia-special": {
+      "id": "top-gear-bolivia-special",
+      "title": "Top Gear Bolivia Special",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "hangout",
+        "comfort",
+        "boys"
+      ],
+      "hook": "the jungle, the death road, and three men who are out of their depth.",
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "top-gear-india-special": {
+      "id": "top-gear-india-special",
+      "title": "Top Gear India Special",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "hangout",
+        "comfort",
+        "boys"
+      ],
+      "hook": "a trade mission that nobody asked for, driven badly across india.",
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "top-gear-patagonia-special": {
+      "id": "top-gear-patagonia-special",
+      "title": "Top Gear Patagonia Special",
+      "year": null,
+      "runtime_min": null,
+      "director": null,
+      "writers": [],
+      "cast": [],
+      "countries": [],
+      "animation": false,
+      "tv": true,
+      "tags": [
+        "hangout",
+        "comfort",
+        "boys"
+      ],
+      "hook": "the last long one. the road runs out and the mood turns.",
+      "in_pool": false,
+      "metadata_source": "hand"
+    },
+    "john-wick-chapter-4-2023": {
+      "id": "john-wick-chapter-4-2023",
+      "title": "John Wick: Chapter 4",
+      "year": 2023,
+      "runtime_min": null,
+      "director": "Chad Stahelski",
+      "writers": [],
+      "cast": [
+        "Keanu Reeves",
+        "Donnie Yen",
+        "Bill Skarsgard"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "boys",
+        "sequel",
+        "spectacle"
+      ],
+      "hook": "the stairs at sacre coeur. count every step he falls down them.",
+      "in_pool": false,
+      "metadata_source": "catalog"
+    },
+    "fahrenheit-451-1966": {
+      "id": "fahrenheit-451-1966",
+      "title": "Fahrenheit 451",
+      "year": 1966,
+      "runtime_min": null,
+      "director": "Francois Truffaut",
+      "writers": [],
+      "cast": [
+        "Oskar Werner",
+        "Julie Christie"
+      ],
+      "countries": [],
+      "animation": false,
+      "tv": false,
+      "tags": [
+        "big_scifi"
+      ],
+      "hook": "firemen burn books for a living, until one of them starts reading what he is paid to destroy.",
+      "in_pool": false,
+      "metadata_source": "catalog"
+    }
+  },
+  "ratings": [
+    {
+      "movie_id": "arrival-2016",
+      "score": 9.7,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-matrix-1999",
+      "score": 9.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "interstellar-2014",
+      "score": 9.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "spirited-away-2001",
+      "score": 9.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "arrested-development-s1-3-2003",
+      "score": 9.4,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "spider-man-into-the-spider-verse-2018",
+      "score": 9.4,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "parasite-2019",
+      "score": 9.4,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "heat-1995",
+      "score": 9.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "jurassic-park-1993",
+      "score": 9.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-big-lebowski-1998",
+      "score": 9.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "whiplash-2014",
+      "score": 9.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "toy-story-3-2010",
+      "score": 9.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "up-2009",
+      "score": 9.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "sinners-2025",
+      "score": 9.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "needs a screen",
+      "source": "chat"
+    },
+    {
+      "movie_id": "andor-2022",
+      "score": 9.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "fawlty-towers-1975",
+      "score": 9.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "inception-2010",
+      "score": 9.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "e-t-the-extra-terrestrial-1982",
+      "score": 9.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "saving-private-ryan-1998",
+      "score": 9.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "la-la-land-2016",
+      "score": 9.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "dazed-and-confused-1993",
+      "score": 9.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "blackkklansman-2018",
+      "score": 9.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "what-we-do-in-the-shadows-2014",
+      "score": 9.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-dark-knight-2008",
+      "score": 9.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "oppenheimer-2023",
+      "score": 9.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "raiders-of-the-lost-ark-1981",
+      "score": 9.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "obsession",
+      "score": 9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "cinema watch; laptop rewatch was lacking",
+      "source": "chat"
+    },
+    {
+      "movie_id": "goodfellas-1990",
+      "score": 9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "mad-max-fury-road-2015",
+      "score": 9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "blade-runner-2049-2017",
+      "score": 9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "dune-2021",
+      "score": 9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "before-sunrise-1995",
+      "score": 9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-grand-budapest-hotel-2014",
+      "score": 8.9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "in-bruges-2008",
+      "score": 8.8,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "everybody-wants-some-2016",
+      "score": 8.7,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-godfather-1972",
+      "score": 8.7,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-departed-2006",
+      "score": 8.7,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "ratatouille-2007",
+      "score": 8.7,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "hot-fuzz-2007",
+      "score": 8.6,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-karate-kid-2010",
+      "score": 8.6,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "a fun watch is sometimes all a movie needs to be",
+      "source": "chat"
+    },
+    {
+      "movie_id": "knives-out-2019",
+      "score": 8.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "ocean-s-eleven-2001",
+      "score": 8.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "top-gun-maverick-2022",
+      "score": 8.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "everything-everywhere-all-at-once-2022",
+      "score": 8.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-social-network-2010",
+      "score": 8.4,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "fargo-1996",
+      "score": 8.4,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "minority-report-2002",
+      "score": 8.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "inside-man-2006",
+      "score": 8.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "huge spike lee fan",
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-death-of-stalin-2017",
+      "score": 8.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "seven-psychopaths-2012",
+      "score": 8.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "no line wasted",
+      "source": "chat"
+    },
+    {
+      "movie_id": "a-fish-called-wanda-1988",
+      "score": 8.3,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "stress-inducing comedic timing",
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-fugitive-1993",
+      "score": 8.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "primal-fear-1996",
+      "score": 8.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "man-of-steel-2013",
+      "score": 8.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "aura farm",
+      "source": "chat"
+    },
+    {
+      "movie_id": "logan-lucky-2017",
+      "score": 8.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "catch-me-if-you-can-2002",
+      "score": 8.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "shaun-of-the-dead-2004",
+      "score": 8.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "caught-stealing-2025",
+      "score": 8.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "snatch-2000",
+      "score": 8.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "pulp-fiction-1994",
+      "score": 8.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "die-hard-1988",
+      "score": 8.1,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-adventures-of-tintin-2011",
+      "score": 7.9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "edge-of-tomorrow-2014",
+      "score": 7.9,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-man-from-u-n-c-l-e-2015",
+      "score": 7.9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-world-s-end-2013",
+      "score": 7.9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-informant-2009",
+      "score": 7.9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "gone-girl-2014",
+      "score": 7.9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "baby-driver-2017",
+      "score": 7.9,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "big-fish-2003",
+      "score": 7.8,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-prestige-2006",
+      "score": 7.8,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "fracture-2007",
+      "score": 7.8,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "se7en-1995",
+      "score": 7.8,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "superbad-2007",
+      "score": 7.8,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "runaway-jury-2003",
+      "score": 7.6,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "glass-onion-2022",
+      "score": 7.6,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-pink-panther-2-2009",
+      "score": 7.5,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-pink-panther-2006",
+      "score": 7.4,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-nice-guys-2016",
+      "score": 7.3,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "gosling in comedy is easy for me",
+      "source": "chat"
+    },
+    {
+      "movie_id": "life-of-pi-2012",
+      "score": 7.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "looper-2012",
+      "score": 7.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "source-code-2011",
+      "score": 7.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "great concept, slightly poor execution",
+      "source": "chat"
+    },
+    {
+      "movie_id": "kiss-kiss-bang-bang-2005",
+      "score": 7.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "mission-impossible-fallout-2018",
+      "score": 7.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "step-brothers-2008",
+      "score": 7.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "napoleon-dynamite-2004",
+      "score": 7,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "burn-after-reading-2008",
+      "score": 6.7,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "far more potential than what was done",
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-dead-don-t-die-2019",
+      "score": 6.2,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "meta too on the nose",
+      "source": "chat"
+    },
+    {
+      "movie_id": "marty-supreme-2025",
+      "score": 4,
+      "love": false,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": "pretentious",
+      "source": "chat"
+    },
+    {
+      "movie_id": "hunt-for-the-wilderpeople",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-secret-life-of-walter-mitty",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "chef",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "piku",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-lunchbox",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-firm",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-rainmaker",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-client",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "a-few-good-men",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "volcano",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "the-core",
+      "score": null,
+      "love": true,
+      "date": null,
+      "company": null,
+      "screen": null,
+      "note": null,
+      "source": "chat"
+    },
+    {
+      "movie_id": "children-of-men-2006",
+      "score": 9.1,
+      "love": true,
+      "date": "2026-09-18",
+      "company": "solo",
+      "screen": "laptop",
+      "note": null,
+      "source": "logged"
+    }
+  ],
+  "watchlist": [
+    {
+      "movie_id": "the-sting-1973",
+      "source": "long-standing",
+      "added_date": null,
+      "starred": false,
+      "context_hint": null
+    },
+    {
+      "movie_id": "the-guard-2011",
+      "source": "claude rec",
+      "added_date": null,
+      "starred": false,
+      "context_hint": null
+    },
+    {
+      "movie_id": "three-billboards-outside-ebbing-missouri-2017",
+      "source": "claude rec",
+      "added_date": null,
+      "starred": false,
+      "context_hint": null
+    }
+  ],
+  "suppressions": [
+    {
+      "movie_id": "game-night",
+      "reason": "too adam sandler adjacent, too hollywood",
+      "date": null,
+      "kind": "rejected"
+    },
+    {
+      "movie_id": "stardust",
+      "reason": "seen too many times",
+      "date": null,
+      "kind": "vetoed"
+    }
+  ],
+  "rec_events": [],
+  "skips": [],
+  "pending": [],
+  "critics": {
+    "Do the Right Thing": {
+      "four_stars": true,
+      "great_movie": true
+    },
+    "Goodfellas": {
+      "four_stars": true,
+      "great_movie": true
+    },
+    "Fargo": {
+      "four_stars": true
+    },
+    "Pulp Fiction": {
+      "four_stars": true
+    },
+    "Raiders of the Lost Ark": {
+      "four_stars": true,
+      "great_movie": true
+    },
+    "E.T. the Extra-Terrestrial": {
+      "four_stars": true,
+      "great_movie": true
+    },
+    "The Dark Knight": {
+      "four_stars": true
+    },
+    "Spirited Away": {
+      "four_stars": true,
+      "great_movie": true
+    },
+    "Up": {
+      "four_stars": true
+    },
+    "Ratatouille": {
+      "four_stars": true
+    },
+    "Chinatown": {
+      "great_movie": true
+    },
+    "The Third Man": {
+      "great_movie": true
+    },
+    "Seven Samurai": {
+      "great_movie": true
+    },
+    "Some Like It Hot": {
+      "great_movie": true
+    },
+    "The Apartment": {
+      "great_movie": true
+    },
+    "2001: A Space Odyssey": {
+      "great_movie": true
+    },
+    "The Conversation": {
+      "great_movie": true
+    },
+    "Network": {
+      "great_movie": true
+    },
+    "12 Angry Men": {
+      "great_movie": true
+    },
+    "Jaws": {
+      "great_movie": true
+    }
+  },
+  "profile": {
+    "weights": {
+      "big_scifi": 1.5,
+      "elite_animation": 1.4,
+      "hangout": 1.3,
+      "emotional_craft": 1.3,
+      "ensemble": 0.7,
+      "smart_dry": 0.7,
+      "farce": 0.6,
+      "heist": 0.4,
+      "comfort": 0.3,
+      "meta_story_first": 0.3,
+      "grim_no_warmth": -0.9,
+      "action_no_feeling": -1.1,
+      "broad_comedy": -1,
+      "sequel": -0.5,
+      "shrug_ending": -1.2,
+      "meta_on_nose": -1.4
+    },
+    "affinities": {
+      "Adam Driver": 1.2,
+      "Ryan Gosling": 0.8,
+      "Spike Lee": 1,
+      "Steven Soderbergh": 0.9,
+      "Martin McDonagh": 1,
+      "Steven Spielberg": 0.9,
+      "Richard Linklater": 1,
+      "Edgar Wright": 0.8,
+      "Taika Waititi": 0.8,
+      "John Cleese": 0.9,
+      "Armando Iannucci": 0.7,
+      "Denis Villeneuve": 0.8,
+      "Hayao Miyazaki": 0.9,
+      "Bong Joon-ho": 0.8,
+      "Rian Johnson": 0.5,
+      "Joel Coen": 0.6,
+      "Ethan Coen": 0.6
+    }
+  },
+  "space": {
+    "version": 2,
+    "geometry": "scored",
+    "method": "claude-sonnet-5 · 32 axes scored in a code session · pca to 2d · force pass",
+    "model": "claude-sonnet-5",
+    "embedded_on": "2026-09-18",
+    "nodes": 1461,
+    "k": 8
+  },
+  "revealed": [
+    "mission-impossible-iii-2006",
+    "the-gray-man-2022",
+    "mission-impossible-dead-reckoning-part-one-2023",
+    "mission-impossible-rogue-nation-2015",
+    "hard-boiled-1992",
+    "jason-bourne-2016",
+    "john-wick-chapter-2-2017",
+    "john-wick-chapter-3-parabellum-2019",
+    "john-wick-chapter-4-2023",
+    "extraction-2020",
+    "the-killer-1989",
+    "the-beekeeper-2024",
+    "salaar-2023",
+    "kill-bill-vol-1-2003",
+    "war-2019",
+    "con-air-1997",
+    "the-fast-and-the-furious-2001",
+    "bad-boys-1995",
+    "the-italian-job-2003",
+    "nobody-2021",
+    "fast-furious-2009",
+    "the-creator-2023",
+    "thx-1138-1971",
+    "logan-s-run-1976",
+    "elysium-2013",
+    "dune-part-two-2024",
+    "12-monkeys-1995",
+    "double-indemnity-1944",
+    "l-a-confidential-1997",
+    "the-big-sleep-1946",
+    "zodiac-2007",
+    "klute-1971",
+    "croupier-1998",
+    "equilibrium-2002",
+    "v-for-vendetta-2005",
+    "nightmare-alley-2021",
+    "american-gangster-2007",
+    "the-trial-of-the-chicago-7-2020",
+    "the-caine-mutiny-1954",
+    "jfk-1991",
+    "judgment-at-nuremberg-1961",
+    "aaranya-kaandam-2010",
+    "the-raid-2-2014",
+    "amores-perros-2000",
+    "chi-raq-2015",
+    "the-man-from-nowhere-2010",
+    "company-2002",
+    "avatar-2009",
+    "dawn-of-the-planet-of-the-apes-2014",
+    "the-empire-strikes-back-1980",
+    "the-wandering-earth-2019",
+    "black-panther-2018",
+    "paan-singh-tomar-2012",
+    "a-time-to-kill-1996",
+    "thelma-louise-1991",
+    "sexy-beast-2000",
+    "asuran-2019",
+    "article-15-2019",
+    "zero-dark-thirty-2012",
+    "z-1969",
+    "missing-1982",
+    "paths-of-glory-1957",
+    "new-world-2013",
+    "nayattu-2021",
+    "black-friday-2004",
+    "the-pelican-brief-1993",
+    "pink-2016",
+    "the-lincoln-lawyer-2011",
+    "jai-bhim-2021",
+    "molly-s-game-2017",
+    "drishyam-2013",
+    "snowpiercer-2013",
+    "fahrenheit-451-1966",
+    "brazil-1985",
+    "the-china-syndrome-1979",
+    "cargo-2009",
+    "soylent-green-1973",
+    "ikarie-xb-1-1963",
+    "alphaville-1965",
+    "blade-runner-1982",
+    "colossus-the-forbin-project-1970",
+    "1984-1984",
+    "aniara-2018"
+  ],
+  "catalog_version": "2026-09-11",
+  "settings": {
+    "starfield": false
+  },
+  "misses": []
+}

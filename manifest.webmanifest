@@ -1,0 +1,15 @@
+{
+  "name": "flicks",
+  "short_name": "flicks",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fdfcf8",
+  "theme_color": "#fdfcf8",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

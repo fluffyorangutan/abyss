@@ -1,0 +1,31 @@
+# REUSE.toml · which path carries which licence · https://reuse.software/spec-3.3/
+version = 1
+
+# the code
+[[annotations]]
+path = ["**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Nevil Hitesh"
+SPDX-License-Identifier = "MIT"
+
+# the words, the record and the design files
+[[annotations]]
+path = ["*.md", "**/*.md", "briefs/**", "reference/**", "ui/**", "src/seed.js"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Nevil Hitesh"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# crimson pro rides under its own licence
+[[annotations]]
+path = ["fonts/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)"
+SPDX-License-Identifier = "OFL-1.1"
+
+# wikidata's facts: each title's article and facts (tools/links.py) and the show
+# table (tools/shows.py)
+[[annotations]]
+path = ["src/links.js", "src/shows.js"]
+precedence = "override"
+SPDX-FileCopyrightText = "Wikidata contributors (https://www.wikidata.org)"
+SPDX-License-Identifier = "CC0-1.0"
